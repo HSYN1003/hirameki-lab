@@ -1,6 +1,6 @@
-通貨心理レーダー｜2026-12-09T05:42:34+00:00
+通貨心理レーダー｜2026-12-09T20:55:05+00:00
 
-鮮度・日付・形式を通過した資料：銀行1行、直接の投資家保有6ペア、指標0件、ニュース5件。
+鮮度・日付・形式を通過した資料：銀行1行、直接の投資家保有6ペア、指標0件、ニュース9件。
 
 投資家の直接保有を確認できた6ペア中、資産運用とレバレッジ型が逆向きなのは4ペア。
 
@@ -10,7 +10,7 @@
 
 短期の方向判断は0/10ペアで根拠を確認。未確認ペアは保留し、上昇確率・安全点数は作りません。
 
-確認できた主な公表：RBA「Review of Payments System Regulation – Issues Prioritisation Paper」 ／ BLS「Major Economic Indicators Latest Numbers」 ／ ECB「Philip R. Lane: Interview with Le Monde」。
+確認できた主な公表：FRB「Federal Reserve issues FOMC statement」 ／ FRB「Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting」 ／ ECB「Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography」。
 
 USD/JPY｜短期：判定保留｜区分間で逆向き
 銀行 2026-12-31：下方向（1行のみ）
