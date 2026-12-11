@@ -1,8 +1,8 @@
-通貨心理レーダー｜2026-12-11T03:25:12+00:00
+通貨心理レーダー｜2026-12-11T20:51:05+00:00
 
 鮮度・日付・形式を通過した資料：銀行1行、直接の投資家保有6ペア、指標1件、ニュース11件。
 
-投資家の直接保有を確認できた6ペア中、資産運用とレバレッジ型が逆向きなのは4ペア。
+投資家の直接保有を確認できた6ペア中、資産運用とレバレッジ型が逆向きなのは2ペア。
 
 企業の計画前提・投資家保有・銀行予想は合計点にせず、同じ予測終点の銀行だけを読み合わせます。
 
@@ -12,9 +12,9 @@
 
 米CPI 総合/最終需要（2026-11・mom・SA）実績-0.1%。発表前保存の市場予想がないため、サプライズは計算しません。指標の強弱だけで為替の方向は断定しません。
 
-確認できた主な公表：FRB「Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system」 ／ BLS「Major Economic Indicators Latest Numbers」 ／ ECB「Frank Elderson: Interview with Milano Finanza」。
+確認できた主な公表：FRB「Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank」 ／ BLS「Major Economic Indicators Latest Numbers」 ／ BoE「New rules ensure safeguards for insurers’ use of funded reinsurance」。
 
-USD/JPY｜短期：判定保留｜区分間で逆向き
+USD/JPY｜短期：判定保留｜同方向側（保有）
 銀行 2026-12-31：下方向（1行のみ）
 銀行 2027-03-31：下方向（1行のみ）
 銀行 2027-06-30：下方向（1行のみ）
@@ -28,7 +28,7 @@ EUR/USD｜短期：判定保留｜区分間で逆向き
 銀行 2027-09-30：上方向（1行のみ）
 銀行 2027-12-31：上方向（1行のみ）
 
-GBP/USD｜短期：判定保留｜区分間で逆向き
+GBP/USD｜短期：判定保留｜同方向側（保有）
 銀行 2026-12-31：下方向（1行のみ）
 銀行 2027-03-31：上方向（1行のみ）
 銀行 2027-06-30：上方向（1行のみ）

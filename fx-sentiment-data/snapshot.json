@@ -1,17 +1,17 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-11T03:25:12+00:00",
+  "generated_at": "2026-12-11T20:51:05+00:00",
   "summary": {
-    "generated_at": "2026-12-11T03:25:12+00:00",
+    "generated_at": "2026-12-11T20:51:05+00:00",
     "headline": "新着・見方の対立・不足情報を自動集約",
     "paragraphs": [
       "鮮度・日付・形式を通過した資料：銀行1行、直接の投資家保有6ペア、指標1件、ニュース11件。",
-      "投資家の直接保有を確認できた6ペア中、資産運用とレバレッジ型が逆向きなのは4ペア。",
+      "投資家の直接保有を確認できた6ペア中、資産運用とレバレッジ型が逆向きなのは2ペア。",
       "企業の計画前提・投資家保有・銀行予想は合計点にせず、同じ予測終点の銀行だけを読み合わせます。",
       "取得/形式/巻戻しの問題が12系統。取得失敗は「新情報なし」としません。",
       "短期の方向判断は0/10ペアで根拠を確認。未確認ペアは保留し、上昇確率・安全点数は作りません。",
       "米CPI 総合/最終需要（2026-11・mom・SA）実績-0.1%。発表前保存の市場予想がないため、サプライズは計算しません。指標の強弱だけで為替の方向は断定しません。",
-      "確認できた主な公表：FRB「Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system」 ／ BLS「Major Economic Indicators Latest Numbers」 ／ ECB「Frank Elderson: Interview with Milano Finanza」。"
+      "確認できた主な公表：FRB「Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank」 ／ BLS「Major Economic Indicators Latest Numbers」 ／ BoE「New rules ensure safeguards for insurers’ use of funded reinsurance」。"
     ],
     "pairs": [
       {
@@ -139,48 +139,48 @@
           }
         ],
         "investors": {
-          "label": "区分間で逆向き",
-          "record_id": "f35e197703658c2b94ed2c7c",
-          "as_of": "2026-12-01",
+          "label": "同方向側（保有）",
+          "record_id": "feb1576c00adcf31ca094bb4",
+          "as_of": "2026-12-08",
           "pair": "USD/JPY",
           "market_code": "097741",
           "report_type": "TFF_COMBINED",
-          "open_interest": 501058,
+          "open_interest": 485902,
           "groups": {
             "dealer": {
-              "long": 58409,
-              "short": 128766,
-              "spreading": 54549
+              "long": 113098,
+              "short": 131335,
+              "spreading": 56776
             },
             "asset": {
-              "long": 141703,
-              "short": 86374,
-              "spreading": 10493
+              "long": 70183,
+              "short": 97985,
+              "spreading": 18762
             },
             "leveraged": {
-              "long": 83948,
-              "short": 119483,
-              "spreading": 50036
+              "long": 88847,
+              "short": 94956,
+              "spreading": 42325
             },
             "other": {
-              "long": 63941,
-              "short": 2468,
-              "spreading": 363
+              "long": 59277,
+              "short": 1653,
+              "spreading": 23
             },
             "nonreportable": {
-              "long": 37616,
-              "short": 48525,
+              "long": 36611,
+              "short": 42086,
               "spreading": 0
             }
           },
           "orientation_sign": -1,
-          "asset_net_oi_pct": -11.042434209213305,
-          "leveraged_net_oi_pct": 7.091993342088141,
+          "asset_net_oi_pct": 5.721729896151899,
+          "leveraged_net_oi_pct": 1.257249404200847,
           "direct_cross_contract": false,
           "probability": null,
-          "change_from": "2026-11-24",
-          "asset_net_change_contracts": 36350,
-          "leveraged_net_change_contracts": 21626
+          "change_from": "2026-12-01",
+          "asset_net_change_contracts": 83132,
+          "leveraged_net_change_contracts": -29426
         },
         "corporate_plans": [],
         "social": {
@@ -198,7 +198,7 @@
           "price_stability": "未測定（オプション実測未接続）",
           "revision_count": 5
         },
-        "synthesis": "銀行 2026-12-31：MUFG 155（基準比下方向）。投資家：区分間で逆向き（資産運用-11.0%／レバレッジ型+7.1%・総建玉比）。企業：対応する新鮮な計画データなし。短期は判定保留。"
+        "synthesis": "銀行 2026-12-31：MUFG 155（基準比下方向）。投資家：同方向側（保有）（資産運用+5.7%／レバレッジ型+1.3%・総建玉比）。企業：対応する新鮮な計画データなし。短期は判定保留。"
       },
       {
         "pair": "EUR/USD",
@@ -326,47 +326,47 @@
         ],
         "investors": {
           "label": "区分間で逆向き",
-          "record_id": "b5b2308a5489fa709fb2ac4a",
-          "as_of": "2026-12-01",
+          "record_id": "a0844330cafba96004822a67",
+          "as_of": "2026-12-08",
           "pair": "EUR/USD",
           "market_code": "099741",
           "report_type": "TFF_COMBINED",
-          "open_interest": 1104330,
+          "open_interest": 1054249,
           "groups": {
             "dealer": {
-              "long": 50042,
-              "short": 221074,
-              "spreading": 121700
+              "long": 51856,
+              "short": 237976,
+              "spreading": 110079
             },
             "asset": {
-              "long": 510205,
-              "short": 291217,
-              "spreading": 54219
+              "long": 519833,
+              "short": 249654,
+              "spreading": 34171
             },
             "leveraged": {
-              "long": 86059,
-              "short": 177549,
-              "spreading": 154207
+              "long": 73290,
+              "short": 191081,
+              "spreading": 135262
             },
             "other": {
-              "long": 27347,
-              "short": 17388,
-              "spreading": 5447
+              "long": 23794,
+              "short": 15846,
+              "spreading": 4766
             },
             "nonreportable": {
-              "long": 95104,
-              "short": 61529,
+              "long": 101199,
+              "short": 75414,
               "spreading": 0
             }
           },
           "orientation_sign": 1,
-          "asset_net_oi_pct": 19.829942136861263,
-          "leveraged_net_oi_pct": -8.284661287839686,
+          "asset_net_oi_pct": 25.627626869933003,
+          "leveraged_net_oi_pct": -11.172977161941818,
           "direct_cross_contract": false,
           "probability": null,
-          "change_from": "2026-11-24",
-          "asset_net_change_contracts": 45638,
-          "leveraged_net_change_contracts": -8898
+          "change_from": "2026-12-01",
+          "asset_net_change_contracts": 51191,
+          "leveraged_net_change_contracts": -26301
         },
         "corporate_plans": [],
         "social": {
@@ -384,7 +384,7 @@
           "price_stability": "未測定（オプション実測未接続）",
           "revision_count": 14
         },
-        "synthesis": "銀行 2026-12-31：MUFG 1.12（基準比上方向）。投資家：区分間で逆向き（資産運用+19.8%／レバレッジ型-8.3%・総建玉比）。企業：対応する新鮮な計画データなし。短期は判定保留。"
+        "synthesis": "銀行 2026-12-31：MUFG 1.12（基準比上方向）。投資家：区分間で逆向き（資産運用+25.6%／レバレッジ型-11.2%・総建玉比）。企業：対応する新鮮な計画データなし。短期は判定保留。"
       },
       {
         "pair": "GBP/USD",
@@ -511,48 +511,48 @@
           }
         ],
         "investors": {
-          "label": "区分間で逆向き",
-          "record_id": "622c57d8545fc8a68243eb9b",
-          "as_of": "2026-12-01",
+          "label": "同方向側（保有）",
+          "record_id": "9122f31f1df03d2861abbd5a",
+          "as_of": "2026-12-08",
           "pair": "GBP/USD",
           "market_code": "096742",
           "report_type": "TFF_COMBINED",
-          "open_interest": 316778,
+          "open_interest": 346238,
           "groups": {
             "dealer": {
-              "long": 132304,
-              "short": 31599,
-              "spreading": 24169
+              "long": 135188,
+              "short": 56801,
+              "spreading": 48997
             },
             "asset": {
-              "long": 21218,
-              "short": 110865,
-              "spreading": 29255
+              "long": 51543,
+              "short": 109446,
+              "spreading": 8336
             },
             "leveraged": {
-              "long": 66094,
-              "short": 57381,
-              "spreading": 20855
+              "long": 56576,
+              "short": 57514,
+              "spreading": 20705
             },
             "other": {
-              "long": 7,
-              "short": 1693,
-              "spreading": 29
+              "long": 110,
+              "short": 2377,
+              "spreading": 114
             },
             "nonreportable": {
-              "long": 22847,
-              "short": 40932,
+              "long": 24669,
+              "short": 41947,
               "spreading": 0
             }
           },
           "orientation_sign": 1,
-          "asset_net_oi_pct": -28.299629393455355,
-          "leveraged_net_oi_pct": 2.750506663972877,
+          "asset_net_oi_pct": -16.723467672525835,
+          "leveraged_net_oi_pct": -0.27091191608084614,
           "direct_cross_contract": false,
           "probability": null,
-          "change_from": "2026-11-24",
-          "asset_net_change_contracts": 6037,
-          "leveraged_net_change_contracts": -8295
+          "change_from": "2026-12-01",
+          "asset_net_change_contracts": 31744,
+          "leveraged_net_change_contracts": -9652
         },
         "corporate_plans": [],
         "social": {
@@ -570,7 +570,7 @@
           "price_stability": "未測定（オプション実測未接続）",
           "revision_count": 5
         },
-        "synthesis": "銀行 2026-12-31：MUFG 1.333（基準比下方向）。投資家：区分間で逆向き（資産運用-28.3%／レバレッジ型+2.8%・総建玉比）。企業：対応する新鮮な計画データなし。短期は判定保留。"
+        "synthesis": "銀行 2026-12-31：MUFG 1.333（基準比下方向）。投資家：同方向側（保有）（資産運用-16.7%／レバレッジ型-0.3%・総建玉比）。企業：対応する新鮮な計画データなし。短期は判定保留。"
       },
       {
         "pair": "AUD/USD",
@@ -698,47 +698,47 @@
         ],
         "investors": {
           "label": "同方向側（保有）",
-          "record_id": "16f80b7ec0c34468c379d29c",
-          "as_of": "2026-12-01",
+          "record_id": "40fb79bfb00b12ceab09cfd7",
+          "as_of": "2026-12-08",
           "pair": "AUD/USD",
           "market_code": "232741",
           "report_type": "TFF_COMBINED",
-          "open_interest": 526977,
+          "open_interest": 542982,
           "groups": {
             "dealer": {
-              "long": 213817,
-              "short": 79926,
-              "spreading": 122313
+              "long": 219496,
+              "short": 152199,
+              "spreading": 124786
             },
             "asset": {
-              "long": 65418,
-              "short": 202649,
-              "spreading": 5413
+              "long": 63672,
+              "short": 133653,
+              "spreading": 4212
             },
             "leveraged": {
-              "long": 55453,
-              "short": 57341,
-              "spreading": 32366
+              "long": 45796,
+              "short": 47784,
+              "spreading": 54739
             },
             "other": {
-              "long": 5325,
-              "short": 1297,
-              "spreading": 70
+              "long": 4924,
+              "short": 1181,
+              "spreading": 83
             },
             "nonreportable": {
-              "long": 26802,
-              "short": 25601,
+              "long": 25274,
+              "short": 24345,
               "spreading": 0
             }
           },
           "orientation_sign": 1,
-          "asset_net_oi_pct": -26.041174472510185,
-          "leveraged_net_oi_pct": -0.3582699055176981,
+          "asset_net_oi_pct": -12.888272539421196,
+          "leveraged_net_oi_pct": -0.366126317262819,
           "direct_cross_contract": false,
           "probability": null,
-          "change_from": "2026-11-24",
-          "asset_net_change_contracts": 39713,
-          "leveraged_net_change_contracts": -25791
+          "change_from": "2026-12-01",
+          "asset_net_change_contracts": 67250,
+          "leveraged_net_change_contracts": -100
         },
         "corporate_plans": [],
         "social": {
@@ -756,7 +756,7 @@
           "price_stability": "未測定（オプション実測未接続）",
           "revision_count": 5
         },
-        "synthesis": "銀行 2026-12-31：MUFG 0.7（基準比下方向）。投資家：同方向側（保有）（資産運用-26.0%／レバレッジ型-0.4%・総建玉比）。企業：対応する新鮮な計画データなし。短期は判定保留。"
+        "synthesis": "銀行 2026-12-31：MUFG 0.7（基準比下方向）。投資家：同方向側（保有）（資産運用-12.9%／レバレッジ型-0.4%・総建玉比）。企業：対応する新鮮な計画データなし。短期は判定保留。"
       },
       {
         "pair": "EUR/JPY",
@@ -889,27 +889,27 @@
         ],
         "investors": {
           "label": "区分間で逆向き",
-          "record_id": "4cfd40f64712bbfaea06065c",
-          "as_of": "2026-12-01",
+          "record_id": "a3da74cf6b32642a19271245",
+          "as_of": "2026-12-08",
           "pair": "EUR/JPY",
           "market_code": "399741",
           "report_type": "TFF_COMBINED",
-          "open_interest": 21979,
+          "open_interest": 30127,
           "groups": {
             "dealer": {
-              "long": 5118,
-              "short": 1434,
-              "spreading": 87
+              "long": 4689,
+              "short": 1433,
+              "spreading": 201
             },
             "asset": {
-              "long": 6200,
-              "short": 13075,
-              "spreading": 878
+              "long": 6273,
+              "short": 10524,
+              "spreading": 905
             },
             "leveraged": {
-              "long": 1517,
-              "short": 400,
-              "spreading": 0
+              "long": 586,
+              "short": 498,
+              "spreading": 7474
             },
             "other": {
               "long": 0,
@@ -917,19 +917,19 @@
               "spreading": 0
             },
             "nonreportable": {
-              "long": 8179,
-              "short": 6105,
+              "long": 9999,
+              "short": 9092,
               "spreading": 0
             }
           },
           "orientation_sign": 1,
-          "asset_net_oi_pct": -31.27985804631694,
-          "leveraged_net_oi_pct": 5.0821238454888755,
+          "asset_net_oi_pct": -14.110266538321108,
+          "leveraged_net_oi_pct": 0.2920967902545889,
           "direct_cross_contract": true,
           "probability": null,
-          "change_from": "2026-11-24",
-          "asset_net_change_contracts": 76,
-          "leveraged_net_change_contracts": -1169
+          "change_from": "2026-12-01",
+          "asset_net_change_contracts": 2624,
+          "leveraged_net_change_contracts": -1029
         },
         "corporate_plans": [],
         "social": {
@@ -947,7 +947,7 @@
           "price_stability": "未測定（オプション実測未接続）",
           "revision_count": 5
         },
-        "synthesis": "銀行 2026-12-31：MUFG 173.6（基準比下方向・換算）。投資家：区分間で逆向き（資産運用-31.3%／レバレッジ型+5.1%・総建玉比）。企業：対応する新鮮な計画データなし。短期は判定保留。"
+        "synthesis": "銀行 2026-12-31：MUFG 173.6（基準比下方向・換算）。投資家：区分間で逆向き（資産運用-14.1%／レバレッジ型+0.3%・総建玉比）。企業：対応する新鮮な計画データなし。短期は判定保留。"
       },
       {
         "pair": "GBP/JPY",
@@ -1382,27 +1382,27 @@
         ],
         "investors": {
           "label": "同方向側（保有）",
-          "record_id": "d04cb27362aaf24bcd8bf09b",
-          "as_of": "2026-12-01",
+          "record_id": "3779c28642c1de85b1bac40d",
+          "as_of": "2026-12-08",
           "pair": "EUR/GBP",
           "market_code": "299741",
           "report_type": "TFF_COMBINED",
-          "open_interest": 44366,
+          "open_interest": 46728,
           "groups": {
             "dealer": {
-              "long": 1808,
-              "short": 24109,
-              "spreading": 3
+              "long": 1358,
+              "short": 24086,
+              "spreading": 1
             },
             "asset": {
-              "long": 23190,
-              "short": 8526,
+              "long": 23258,
+              "short": 8537,
               "spreading": 927
             },
             "leveraged": {
-              "long": 4567,
-              "short": 3727,
-              "spreading": 768
+              "long": 4892,
+              "short": 3630,
+              "spreading": 1991
             },
             "other": {
               "long": 0,
@@ -1410,19 +1410,19 @@
               "spreading": 0
             },
             "nonreportable": {
-              "long": 13103,
-              "short": 6306,
+              "long": 14301,
+              "short": 7556,
               "spreading": 0
             }
           },
           "orientation_sign": 1,
-          "asset_net_oi_pct": 33.0523373754677,
-          "leveraged_net_oi_pct": 1.8933417481855475,
+          "asset_net_oi_pct": 31.503595274781716,
+          "leveraged_net_oi_pct": 2.7007361753124464,
           "direct_cross_contract": true,
           "probability": null,
-          "change_from": "2026-11-24",
-          "asset_net_change_contracts": 32,
-          "leveraged_net_change_contracts": 1253
+          "change_from": "2026-12-01",
+          "asset_net_change_contracts": 57,
+          "leveraged_net_change_contracts": 422
         },
         "corporate_plans": [],
         "social": {
@@ -1440,7 +1440,7 @@
           "price_stability": "未測定（オプション実測未接続）",
           "revision_count": 5
         },
-        "synthesis": "銀行 2026-12-31：MUFG 0.84021（基準比上方向・換算）。投資家：同方向側（保有）（資産運用+33.1%／レバレッジ型+1.9%・総建玉比）。企業：対応する新鮮な計画データなし。短期は判定保留。"
+        "synthesis": "銀行 2026-12-31：MUFG 0.84021（基準比上方向・換算）。投資家：同方向側（保有）（資産運用+31.5%／レバレッジ型+2.7%・総建玉比）。企業：対応する新鮮な計画データなし。短期は判定保留。"
       },
       {
         "pair": "EUR/AUD",
@@ -1746,13 +1746,97 @@
       }
     ],
     "coverage": {
-      "fresh_records": 98,
-      "total_records": 514,
+      "fresh_records": 104,
+      "total_records": 522,
       "banks": 1,
       "direct_position_pairs": 6,
       "failed_sources": 12
     },
     "news": [
+      {
+        "id": "de72799c9b61664299bddbda",
+        "kind": "news",
+        "source": "fed",
+        "publisher": "FRB",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "observed_at": "2026-12-11T16:00:00+00:00",
+        "published_at": "2026-12-11T16:00:00+00:00",
+        "date_precision": "second",
+        "payload": {
+          "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+          "currencies": [
+            "USD"
+          ],
+          "updated_at": null,
+          "direction": null,
+          "role": "official_release",
+          "importance": "未分類"
+        },
+        "provenance": "https_validated",
+        "fetched_at": "2026-12-11T20:51:05+00:00",
+        "raw_sha256": "542076575293f16977f10e32de2ee14679b312c20cf47f5faa8eb8d9405056da",
+        "first_seen_at": "2026-12-11T20:51:05+00:00",
+        "last_seen_at": "2026-12-11T20:51:05+00:00",
+        "semantic_hash": "f31bd52c647561041935224245eacb098c487bf0f9535b7df29859c94e488a14",
+        "version": 1,
+        "also_reported_by": []
+      },
+      {
+        "id": "8d22e927ad7cc1c167b7022b",
+        "kind": "news",
+        "source": "bls",
+        "publisher": "BLS",
+        "url": "https://www.bls.gov/bls/",
+        "observed_at": "2026-12-11T15:01:02+00:00",
+        "published_at": "2026-12-11T15:01:02+00:00",
+        "date_precision": "second",
+        "payload": {
+          "title": "Major Economic Indicators Latest Numbers",
+          "currencies": [
+            "USD"
+          ],
+          "updated_at": null,
+          "direction": null,
+          "role": "official_release",
+          "importance": "未分類"
+        },
+        "provenance": "https_validated",
+        "fetched_at": "2026-12-11T20:51:05+00:00",
+        "raw_sha256": "a318dd6834351930de7f6475d5ba9d38f69f5b258f9a3de673a9020c8623bee3",
+        "first_seen_at": "2026-10-16T06:47:59+00:00",
+        "last_seen_at": "2026-12-11T20:51:05+00:00",
+        "semantic_hash": "001ef9a49cbca43fbb9e6b5c0b62c11915b27bb6739600b0b159b64fdb26fc06",
+        "version": 20,
+        "also_reported_by": []
+      },
+      {
+        "id": "2f2b2abac33dd481a065f7af",
+        "kind": "news",
+        "source": "boe",
+        "publisher": "BoE",
+        "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+        "observed_at": "2026-12-11T10:00:00+00:00",
+        "published_at": "2026-12-11T10:00:00+00:00",
+        "date_precision": "second",
+        "payload": {
+          "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+          "currencies": [
+            "GBP"
+          ],
+          "updated_at": null,
+          "direction": null,
+          "role": "official_release",
+          "importance": "未分類"
+        },
+        "provenance": "https_validated",
+        "fetched_at": "2026-12-11T20:51:05+00:00",
+        "raw_sha256": "baf3426a8689130a0ea9c5e33cccc32fde0f378a541b0504dbab9b487f04f880",
+        "first_seen_at": "2026-12-11T20:51:05+00:00",
+        "last_seen_at": "2026-12-11T20:51:05+00:00",
+        "semantic_hash": "914ee68b1e967c538fc163415a8ef678943bf003b12855dbaabcf5f047bef243",
+        "version": 1,
+        "also_reported_by": []
+      },
       {
         "id": "15a5eaffdb30e69e253ea4b6",
         "kind": "news",
@@ -1776,37 +1860,9 @@
         "fetched_at": "2026-12-11T03:25:12+00:00",
         "raw_sha256": "d18d178bd2a057721104c471f3b94523fcc3d75d7ac56b362af464174309a5d1",
         "first_seen_at": "2026-12-11T03:25:12+00:00",
-        "last_seen_at": "2026-12-11T03:25:12+00:00",
+        "last_seen_at": "2026-12-11T20:51:05+00:00",
         "semantic_hash": "8f832de9257f0541dde370ab3283b54e812a4b77634f1a6055224cac8f0306b1",
         "version": 1,
-        "also_reported_by": []
-      },
-      {
-        "id": "8d22e927ad7cc1c167b7022b",
-        "kind": "news",
-        "source": "bls",
-        "publisher": "BLS",
-        "url": "https://www.bls.gov/bls/",
-        "observed_at": "2026-12-10T15:37:57+00:00",
-        "published_at": "2026-12-10T15:37:57+00:00",
-        "date_precision": "second",
-        "payload": {
-          "title": "Major Economic Indicators Latest Numbers",
-          "currencies": [
-            "USD"
-          ],
-          "updated_at": null,
-          "direction": null,
-          "role": "official_release",
-          "importance": "未分類"
-        },
-        "provenance": "https_validated",
-        "fetched_at": "2026-12-11T03:25:12+00:00",
-        "raw_sha256": "88543e33d6e047178e6971b4b413a3be4e86bdd912282b457de499a35bb2c4d9",
-        "first_seen_at": "2026-10-16T06:47:59+00:00",
-        "last_seen_at": "2026-12-11T03:25:12+00:00",
-        "semantic_hash": "5dc08856adfa3868bd810d9319c5764e2b388ce167563635da5aa16eb3b87f6d",
-        "version": 19,
         "also_reported_by": []
       },
       {
@@ -1832,7 +1888,7 @@
         "fetched_at": "2026-12-10T09:34:16+00:00",
         "raw_sha256": "3cd7cb74df3c57a18679efb07a3a95e735fce9093373308f1c53036e162099da",
         "first_seen_at": "2026-12-10T09:34:16+00:00",
-        "last_seen_at": "2026-12-11T03:25:12+00:00",
+        "last_seen_at": "2026-12-11T20:51:05+00:00",
         "semantic_hash": "81c7f3ed4070e9c4b12c70ffb93495408a5db41876b9e99d4ce037af676f18a2",
         "version": 1,
         "also_reported_by": []
@@ -1888,7 +1944,7 @@
         "fetched_at": "2026-12-09T20:55:05+00:00",
         "raw_sha256": "7409872c056106f31bef15fc3dbef740010b1907b7057d655eab301ec635cab8",
         "first_seen_at": "2026-12-09T20:55:05+00:00",
-        "last_seen_at": "2026-12-11T03:25:12+00:00",
+        "last_seen_at": "2026-12-11T20:51:05+00:00",
         "semantic_hash": "39d328f6d7701446e469ff9362357dbf57f75921fec2181f1f16f875620a21af",
         "version": 1,
         "also_reported_by": []
@@ -1916,7 +1972,7 @@
         "fetched_at": "2026-12-09T20:55:05+00:00",
         "raw_sha256": "7409872c056106f31bef15fc3dbef740010b1907b7057d655eab301ec635cab8",
         "first_seen_at": "2026-12-09T20:55:05+00:00",
-        "last_seen_at": "2026-12-11T03:25:12+00:00",
+        "last_seen_at": "2026-12-11T20:51:05+00:00",
         "semantic_hash": "a98882f33eaf48c6865bcea172b3ce8a3f28ef8a0591ec4782100bf3e9788e8c",
         "version": 1,
         "also_reported_by": []
@@ -1944,7 +2000,7 @@
         "fetched_at": "2026-12-09T20:55:05+00:00",
         "raw_sha256": "f35e08264abd66dcc826931965691513758e0564a03ab2f2f8ff704f382cb8c3",
         "first_seen_at": "2026-12-09T20:55:05+00:00",
-        "last_seen_at": "2026-12-11T03:25:12+00:00",
+        "last_seen_at": "2026-12-11T20:51:05+00:00",
         "semantic_hash": "d47906131cc1ef079b189435f3e64d9c28e227858c1be6417f8e69afae3b9397",
         "version": 1,
         "also_reported_by": []
@@ -1972,7 +2028,7 @@
         "fetched_at": "2026-12-09T20:55:05+00:00",
         "raw_sha256": "e9b83121f492053eac5b80f78199d5079a0c53795c62e16285fa9bee8cd811b5",
         "first_seen_at": "2026-12-09T20:55:05+00:00",
-        "last_seen_at": "2026-12-11T03:25:12+00:00",
+        "last_seen_at": "2026-12-11T20:51:05+00:00",
         "semantic_hash": "071f4d981ba4ceffb47173da997a536b86844b17adf45863f962b3978c96f844",
         "version": 1,
         "also_reported_by": []
@@ -2004,66 +2060,97 @@
         "semantic_hash": "168e3d249cc567792a0e1188598c27b9c993b84b6a9928620a13154b4f80b28b",
         "version": 1,
         "also_reported_by": []
-      },
-      {
-        "id": "e0b7c1f9b137b5f9483b8a57",
-        "kind": "news",
-        "source": "ecb",
-        "publisher": "ECB",
-        "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-        "observed_at": "2026-12-08T07:30:00+00:00",
-        "published_at": "2026-12-08T07:30:00+00:00",
-        "date_precision": "second",
-        "payload": {
-          "title": "Philip R. Lane: Interview with Le Monde",
-          "currencies": [
-            "EUR"
-          ],
-          "updated_at": null,
-          "direction": null,
-          "role": "official_release",
-          "importance": "未分類"
-        },
-        "provenance": "https_validated",
-        "fetched_at": "2026-12-08T07:40:54+00:00",
-        "raw_sha256": "1e75047d1dcb3e340475812073942f3ba8fbeaacf180de509775f0adfbde5bce",
-        "first_seen_at": "2026-12-08T07:40:54+00:00",
-        "last_seen_at": "2026-12-11T03:25:12+00:00",
-        "semantic_hash": "3dea84770b7c9141798421ebb8310e6f0a22674042d6382d72f8b2a58318e4d9",
-        "version": 1,
-        "also_reported_by": []
-      },
-      {
-        "id": "942af1466fb2ba4fa90abdaa",
-        "kind": "news",
-        "source": "rba",
-        "publisher": "RBA",
-        "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
-        "observed_at": "2026-12-08T04:30:00+00:00",
-        "published_at": "2026-12-08T04:30:00+00:00",
-        "date_precision": "second",
-        "payload": {
-          "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
-          "currencies": [
-            "AUD"
-          ],
-          "updated_at": null,
-          "direction": null,
-          "role": "official_release",
-          "importance": "高"
-        },
-        "provenance": "https_validated",
-        "fetched_at": "2026-12-08T07:40:54+00:00",
-        "raw_sha256": "f644400118b5a9937520de804de755c1eccff4e07f780cfd014368ef3415e594",
-        "first_seen_at": "2026-12-08T07:40:54+00:00",
-        "last_seen_at": "2026-12-08T07:40:54+00:00",
-        "semantic_hash": "40fde7c4757094f30b2c153c93cdcb26d4654bf44a7b10ca3f7d56622c02a226",
-        "version": 1,
-        "also_reported_by": []
       }
     ]
   },
   "records": [
+    {
+      "id": "de72799c9b61664299bddbda",
+      "kind": "news",
+      "source": "fed",
+      "publisher": "FRB",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "observed_at": "2026-12-11T16:00:00+00:00",
+      "published_at": "2026-12-11T16:00:00+00:00",
+      "date_precision": "second",
+      "payload": {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "currencies": [
+          "USD"
+        ],
+        "updated_at": null,
+        "direction": null,
+        "role": "official_release",
+        "importance": "未分類"
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-11T20:51:05+00:00",
+      "raw_sha256": "542076575293f16977f10e32de2ee14679b312c20cf47f5faa8eb8d9405056da",
+      "first_seen_at": "2026-12-11T20:51:05+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
+      "semantic_hash": "f31bd52c647561041935224245eacb098c487bf0f9535b7df29859c94e488a14",
+      "version": 1,
+      "eligible": true,
+      "exclusion_reason": null
+    },
+    {
+      "id": "8d22e927ad7cc1c167b7022b",
+      "kind": "news",
+      "source": "bls",
+      "publisher": "BLS",
+      "url": "https://www.bls.gov/bls/",
+      "observed_at": "2026-12-11T15:01:02+00:00",
+      "published_at": "2026-12-11T15:01:02+00:00",
+      "date_precision": "second",
+      "payload": {
+        "title": "Major Economic Indicators Latest Numbers",
+        "currencies": [
+          "USD"
+        ],
+        "updated_at": null,
+        "direction": null,
+        "role": "official_release",
+        "importance": "未分類"
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-11T20:51:05+00:00",
+      "raw_sha256": "a318dd6834351930de7f6475d5ba9d38f69f5b258f9a3de673a9020c8623bee3",
+      "first_seen_at": "2026-10-16T06:47:59+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
+      "semantic_hash": "001ef9a49cbca43fbb9e6b5c0b62c11915b27bb6739600b0b159b64fdb26fc06",
+      "version": 20,
+      "eligible": true,
+      "exclusion_reason": null
+    },
+    {
+      "id": "2f2b2abac33dd481a065f7af",
+      "kind": "news",
+      "source": "boe",
+      "publisher": "BoE",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+      "observed_at": "2026-12-11T10:00:00+00:00",
+      "published_at": "2026-12-11T10:00:00+00:00",
+      "date_precision": "second",
+      "payload": {
+        "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+        "currencies": [
+          "GBP"
+        ],
+        "updated_at": null,
+        "direction": null,
+        "role": "official_release",
+        "importance": "未分類"
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-11T20:51:05+00:00",
+      "raw_sha256": "baf3426a8689130a0ea9c5e33cccc32fde0f378a541b0504dbab9b487f04f880",
+      "first_seen_at": "2026-12-11T20:51:05+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
+      "semantic_hash": "914ee68b1e967c538fc163415a8ef678943bf003b12855dbaabcf5f047bef243",
+      "version": 1,
+      "eligible": true,
+      "exclusion_reason": null
+    },
     {
       "id": "15a5eaffdb30e69e253ea4b6",
       "kind": "news",
@@ -2087,38 +2174,9 @@
       "fetched_at": "2026-12-11T03:25:12+00:00",
       "raw_sha256": "d18d178bd2a057721104c471f3b94523fcc3d75d7ac56b362af464174309a5d1",
       "first_seen_at": "2026-12-11T03:25:12+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "8f832de9257f0541dde370ab3283b54e812a4b77634f1a6055224cac8f0306b1",
       "version": 1,
-      "eligible": true,
-      "exclusion_reason": null
-    },
-    {
-      "id": "8d22e927ad7cc1c167b7022b",
-      "kind": "news",
-      "source": "bls",
-      "publisher": "BLS",
-      "url": "https://www.bls.gov/bls/",
-      "observed_at": "2026-12-10T15:37:57+00:00",
-      "published_at": "2026-12-10T15:37:57+00:00",
-      "date_precision": "second",
-      "payload": {
-        "title": "Major Economic Indicators Latest Numbers",
-        "currencies": [
-          "USD"
-        ],
-        "updated_at": null,
-        "direction": null,
-        "role": "official_release",
-        "importance": "未分類"
-      },
-      "provenance": "https_validated",
-      "fetched_at": "2026-12-11T03:25:12+00:00",
-      "raw_sha256": "88543e33d6e047178e6971b4b413a3be4e86bdd912282b457de499a35bb2c4d9",
-      "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
-      "semantic_hash": "5dc08856adfa3868bd810d9319c5764e2b388ce167563635da5aa16eb3b87f6d",
-      "version": 19,
       "eligible": true,
       "exclusion_reason": null
     },
@@ -2151,7 +2209,7 @@
       "fetched_at": "2026-12-11T03:25:12+00:00",
       "raw_sha256": "c831c8a061839f609b571c688cbd267491a23b4f3b5e30a3ad16f4e9abd1353d",
       "first_seen_at": "2026-12-11T03:25:12+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "21c9fa9ee0a65f9c5cf3ccff8421b4610ada587611a0d18951e9b5d1e82a2167",
       "version": 1,
       "eligible": true,
@@ -2180,7 +2238,7 @@
       "fetched_at": "2026-12-10T09:34:16+00:00",
       "raw_sha256": "3cd7cb74df3c57a18679efb07a3a95e735fce9093373308f1c53036e162099da",
       "first_seen_at": "2026-12-10T09:34:16+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "81c7f3ed4070e9c4b12c70ffb93495408a5db41876b9e99d4ce037af676f18a2",
       "version": 1,
       "eligible": true,
@@ -2238,7 +2296,7 @@
       "fetched_at": "2026-12-09T20:55:05+00:00",
       "raw_sha256": "7409872c056106f31bef15fc3dbef740010b1907b7057d655eab301ec635cab8",
       "first_seen_at": "2026-12-09T20:55:05+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "39d328f6d7701446e469ff9362357dbf57f75921fec2181f1f16f875620a21af",
       "version": 1,
       "eligible": true,
@@ -2267,7 +2325,7 @@
       "fetched_at": "2026-12-09T20:55:05+00:00",
       "raw_sha256": "7409872c056106f31bef15fc3dbef740010b1907b7057d655eab301ec635cab8",
       "first_seen_at": "2026-12-09T20:55:05+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "a98882f33eaf48c6865bcea172b3ce8a3f28ef8a0591ec4782100bf3e9788e8c",
       "version": 1,
       "eligible": true,
@@ -2296,7 +2354,7 @@
       "fetched_at": "2026-12-09T20:55:05+00:00",
       "raw_sha256": "f35e08264abd66dcc826931965691513758e0564a03ab2f2f8ff704f382cb8c3",
       "first_seen_at": "2026-12-09T20:55:05+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "d47906131cc1ef079b189435f3e64d9c28e227858c1be6417f8e69afae3b9397",
       "version": 1,
       "eligible": true,
@@ -2325,7 +2383,7 @@
       "fetched_at": "2026-12-09T20:55:05+00:00",
       "raw_sha256": "e9b83121f492053eac5b80f78199d5079a0c53795c62e16285fa9bee8cd811b5",
       "first_seen_at": "2026-12-09T20:55:05+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "071f4d981ba4ceffb47173da997a536b86844b17adf45863f962b3978c96f844",
       "version": 1,
       "eligible": true,
@@ -2383,11 +2441,11 @@
       "fetched_at": "2026-12-08T07:40:54+00:00",
       "raw_sha256": "1e75047d1dcb3e340475812073942f3ba8fbeaacf180de509775f0adfbde5bce",
       "first_seen_at": "2026-12-08T07:40:54+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "3dea84770b7c9141798421ebb8310e6f0a22674042d6382d72f8b2a58318e4d9",
       "version": 1,
-      "eligible": true,
-      "exclusion_reason": null
+      "eligible": false,
+      "exclusion_reason": "鮮度期限経過"
     },
     {
       "id": "942af1466fb2ba4fa90abdaa",
@@ -2415,6 +2473,366 @@
       "last_seen_at": "2026-12-08T07:40:54+00:00",
       "semantic_hash": "40fde7c4757094f30b2c153c93cdcb26d4654bf44a7b10ca3f7d56622c02a226",
       "version": 1,
+      "eligible": false,
+      "exclusion_reason": "鮮度期限経過"
+    },
+    {
+      "id": "9122f31f1df03d2861abbd5a",
+      "kind": "positioning",
+      "source": "cftc",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
+      "observed_at": "2026-12-08",
+      "published_at": null,
+      "date_precision": "day",
+      "payload": {
+        "pair": "GBP/USD",
+        "market_code": "096742",
+        "report_type": "TFF_COMBINED",
+        "open_interest": 346238,
+        "groups": {
+          "dealer": {
+            "long": 135188,
+            "short": 56801,
+            "spreading": 48997
+          },
+          "asset": {
+            "long": 51543,
+            "short": 109446,
+            "spreading": 8336
+          },
+          "leveraged": {
+            "long": 56576,
+            "short": 57514,
+            "spreading": 20705
+          },
+          "other": {
+            "long": 110,
+            "short": 2377,
+            "spreading": 114
+          },
+          "nonreportable": {
+            "long": 24669,
+            "short": 41947,
+            "spreading": 0
+          }
+        },
+        "orientation_sign": 1,
+        "asset_net_oi_pct": -16.723467672525835,
+        "leveraged_net_oi_pct": -0.27091191608084614,
+        "direct_cross_contract": false,
+        "probability": null,
+        "change_from": "2026-12-01",
+        "asset_net_change_contracts": 31744,
+        "leveraged_net_change_contracts": -9652
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-11T20:51:05+00:00",
+      "raw_sha256": "3d5642ba4419a02a26d3fc11edf9ae4f3f060060a31451299ef520869590c862",
+      "first_seen_at": "2026-12-11T20:51:05+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
+      "semantic_hash": "5852ede0d48a54c5f3434f0249311e5c7d0d25aed41abbadbd80cf4cc5fe07c2",
+      "version": 1,
+      "eligible": true,
+      "exclusion_reason": null
+    },
+    {
+      "id": "feb1576c00adcf31ca094bb4",
+      "kind": "positioning",
+      "source": "cftc",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
+      "observed_at": "2026-12-08",
+      "published_at": null,
+      "date_precision": "day",
+      "payload": {
+        "pair": "USD/JPY",
+        "market_code": "097741",
+        "report_type": "TFF_COMBINED",
+        "open_interest": 485902,
+        "groups": {
+          "dealer": {
+            "long": 113098,
+            "short": 131335,
+            "spreading": 56776
+          },
+          "asset": {
+            "long": 70183,
+            "short": 97985,
+            "spreading": 18762
+          },
+          "leveraged": {
+            "long": 88847,
+            "short": 94956,
+            "spreading": 42325
+          },
+          "other": {
+            "long": 59277,
+            "short": 1653,
+            "spreading": 23
+          },
+          "nonreportable": {
+            "long": 36611,
+            "short": 42086,
+            "spreading": 0
+          }
+        },
+        "orientation_sign": -1,
+        "asset_net_oi_pct": 5.721729896151899,
+        "leveraged_net_oi_pct": 1.257249404200847,
+        "direct_cross_contract": false,
+        "probability": null,
+        "change_from": "2026-12-01",
+        "asset_net_change_contracts": 83132,
+        "leveraged_net_change_contracts": -29426
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-11T20:51:05+00:00",
+      "raw_sha256": "3d5642ba4419a02a26d3fc11edf9ae4f3f060060a31451299ef520869590c862",
+      "first_seen_at": "2026-12-11T20:51:05+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
+      "semantic_hash": "34e68fbb38dfd37a69fda4f59fdf8df04bacaf7345ce8a7bd7e098acaabd0bb5",
+      "version": 1,
+      "eligible": true,
+      "exclusion_reason": null
+    },
+    {
+      "id": "a0844330cafba96004822a67",
+      "kind": "positioning",
+      "source": "cftc",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
+      "observed_at": "2026-12-08",
+      "published_at": null,
+      "date_precision": "day",
+      "payload": {
+        "pair": "EUR/USD",
+        "market_code": "099741",
+        "report_type": "TFF_COMBINED",
+        "open_interest": 1054249,
+        "groups": {
+          "dealer": {
+            "long": 51856,
+            "short": 237976,
+            "spreading": 110079
+          },
+          "asset": {
+            "long": 519833,
+            "short": 249654,
+            "spreading": 34171
+          },
+          "leveraged": {
+            "long": 73290,
+            "short": 191081,
+            "spreading": 135262
+          },
+          "other": {
+            "long": 23794,
+            "short": 15846,
+            "spreading": 4766
+          },
+          "nonreportable": {
+            "long": 101199,
+            "short": 75414,
+            "spreading": 0
+          }
+        },
+        "orientation_sign": 1,
+        "asset_net_oi_pct": 25.627626869933003,
+        "leveraged_net_oi_pct": -11.172977161941818,
+        "direct_cross_contract": false,
+        "probability": null,
+        "change_from": "2026-12-01",
+        "asset_net_change_contracts": 51191,
+        "leveraged_net_change_contracts": -26301
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-11T20:51:05+00:00",
+      "raw_sha256": "3d5642ba4419a02a26d3fc11edf9ae4f3f060060a31451299ef520869590c862",
+      "first_seen_at": "2026-12-11T20:51:05+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
+      "semantic_hash": "65a589b0ddf61def99814ea67060a80b49d38ab439be9d67cde75571d769f1af",
+      "version": 1,
+      "eligible": true,
+      "exclusion_reason": null
+    },
+    {
+      "id": "3779c28642c1de85b1bac40d",
+      "kind": "positioning",
+      "source": "cftc",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
+      "observed_at": "2026-12-08",
+      "published_at": null,
+      "date_precision": "day",
+      "payload": {
+        "pair": "EUR/GBP",
+        "market_code": "299741",
+        "report_type": "TFF_COMBINED",
+        "open_interest": 46728,
+        "groups": {
+          "dealer": {
+            "long": 1358,
+            "short": 24086,
+            "spreading": 1
+          },
+          "asset": {
+            "long": 23258,
+            "short": 8537,
+            "spreading": 927
+          },
+          "leveraged": {
+            "long": 4892,
+            "short": 3630,
+            "spreading": 1991
+          },
+          "other": {
+            "long": 0,
+            "short": 0,
+            "spreading": 0
+          },
+          "nonreportable": {
+            "long": 14301,
+            "short": 7556,
+            "spreading": 0
+          }
+        },
+        "orientation_sign": 1,
+        "asset_net_oi_pct": 31.503595274781716,
+        "leveraged_net_oi_pct": 2.7007361753124464,
+        "direct_cross_contract": true,
+        "probability": null,
+        "change_from": "2026-12-01",
+        "asset_net_change_contracts": 57,
+        "leveraged_net_change_contracts": 422
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-11T20:51:05+00:00",
+      "raw_sha256": "3d5642ba4419a02a26d3fc11edf9ae4f3f060060a31451299ef520869590c862",
+      "first_seen_at": "2026-12-11T20:51:05+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
+      "semantic_hash": "2e145bc36db33611e5bb8bbc92dd5906ad9d8680e02eb36c7afc889046dc155c",
+      "version": 1,
+      "eligible": true,
+      "exclusion_reason": null
+    },
+    {
+      "id": "a3da74cf6b32642a19271245",
+      "kind": "positioning",
+      "source": "cftc",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
+      "observed_at": "2026-12-08",
+      "published_at": null,
+      "date_precision": "day",
+      "payload": {
+        "pair": "EUR/JPY",
+        "market_code": "399741",
+        "report_type": "TFF_COMBINED",
+        "open_interest": 30127,
+        "groups": {
+          "dealer": {
+            "long": 4689,
+            "short": 1433,
+            "spreading": 201
+          },
+          "asset": {
+            "long": 6273,
+            "short": 10524,
+            "spreading": 905
+          },
+          "leveraged": {
+            "long": 586,
+            "short": 498,
+            "spreading": 7474
+          },
+          "other": {
+            "long": 0,
+            "short": 0,
+            "spreading": 0
+          },
+          "nonreportable": {
+            "long": 9999,
+            "short": 9092,
+            "spreading": 0
+          }
+        },
+        "orientation_sign": 1,
+        "asset_net_oi_pct": -14.110266538321108,
+        "leveraged_net_oi_pct": 0.2920967902545889,
+        "direct_cross_contract": true,
+        "probability": null,
+        "change_from": "2026-12-01",
+        "asset_net_change_contracts": 2624,
+        "leveraged_net_change_contracts": -1029
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-11T20:51:05+00:00",
+      "raw_sha256": "3d5642ba4419a02a26d3fc11edf9ae4f3f060060a31451299ef520869590c862",
+      "first_seen_at": "2026-12-11T20:51:05+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
+      "semantic_hash": "c807188661ea6441f6a2b4b94295fe3685eb91af284260c388b2a9727fa4df80",
+      "version": 1,
+      "eligible": true,
+      "exclusion_reason": null
+    },
+    {
+      "id": "40fb79bfb00b12ceab09cfd7",
+      "kind": "positioning",
+      "source": "cftc",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
+      "observed_at": "2026-12-08",
+      "published_at": null,
+      "date_precision": "day",
+      "payload": {
+        "pair": "AUD/USD",
+        "market_code": "232741",
+        "report_type": "TFF_COMBINED",
+        "open_interest": 542982,
+        "groups": {
+          "dealer": {
+            "long": 219496,
+            "short": 152199,
+            "spreading": 124786
+          },
+          "asset": {
+            "long": 63672,
+            "short": 133653,
+            "spreading": 4212
+          },
+          "leveraged": {
+            "long": 45796,
+            "short": 47784,
+            "spreading": 54739
+          },
+          "other": {
+            "long": 4924,
+            "short": 1181,
+            "spreading": 83
+          },
+          "nonreportable": {
+            "long": 25274,
+            "short": 24345,
+            "spreading": 0
+          }
+        },
+        "orientation_sign": 1,
+        "asset_net_oi_pct": -12.888272539421196,
+        "leveraged_net_oi_pct": -0.366126317262819,
+        "direct_cross_contract": false,
+        "probability": null,
+        "change_from": "2026-12-01",
+        "asset_net_change_contracts": 67250,
+        "leveraged_net_change_contracts": -100
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-11T20:51:05+00:00",
+      "raw_sha256": "3d5642ba4419a02a26d3fc11edf9ae4f3f060060a31451299ef520869590c862",
+      "first_seen_at": "2026-12-11T20:51:05+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
+      "semantic_hash": "74cbbc0bf6fbfddd32ef531f96314dbf86aeafd647654bee2fe8350e8113c910",
+      "version": 1,
       "eligible": true,
       "exclusion_reason": null
     },
@@ -2441,7 +2859,7 @@
       "fetched_at": "2026-12-07T21:51:48+00:00",
       "raw_sha256": "b48dea98f1169a9bc85d86dd1e8c978b8e194e5d4a1eb5ab46f8ec849203ebf8",
       "first_seen_at": "2026-12-07T21:51:48+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "2714d684fa26c00de0d6803081f9d3f84222a3901c90f48c2d05bd6f91aab150",
       "version": 1,
       "eligible": false,
@@ -2470,7 +2888,7 @@
       "fetched_at": "2026-12-05T00:56:15+00:00",
       "raw_sha256": "c5d8ce4e1f205b936a3c3a33412f3bdb5dd36125ad58cc2571e593059f30b32c",
       "first_seen_at": "2026-12-05T00:56:15+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "c879a5f53576d42f743d90f018c9d787657df29fa4f6f5e510be0ed8e6acfbce",
       "version": 1,
       "eligible": false,
@@ -2499,7 +2917,7 @@
       "fetched_at": "2026-12-04T17:56:25+00:00",
       "raw_sha256": "fb53877087db065a7aff4098bb55e7c2073599bde6a58013c1de699f39870a1a",
       "first_seen_at": "2026-12-04T17:56:25+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "46fa50fc4d59faf9d99fbea795f1c116741a05b7d2abe7671f12e6d911fdfc3c",
       "version": 1,
       "eligible": false,
@@ -2528,7 +2946,7 @@
       "fetched_at": "2026-12-04T17:56:25+00:00",
       "raw_sha256": "29e94622ee24ceece42a21a6ec1430ab1888f4c15b6bd3a9bdbf0537dee73459",
       "first_seen_at": "2026-12-04T17:56:25+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "cc828d252370cb9b70dc21b9aafce13bfa5e9fc0503c4b25174bfea223dca743",
       "version": 1,
       "eligible": false,
@@ -2557,7 +2975,7 @@
       "fetched_at": "2026-12-04T08:35:56+00:00",
       "raw_sha256": "555b9d81f7699c76f0b500f870e1b9d0c4fc7c45d0bd5462c753a371fc7fb0bc",
       "first_seen_at": "2026-12-04T08:35:56+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "67ad875388e7440e4c22308e4a725a4622770038a8339d6766bb4e2d76434a58",
       "version": 1,
       "eligible": false,
@@ -2586,7 +3004,7 @@
       "fetched_at": "2026-12-03T13:22:40+00:00",
       "raw_sha256": "c6a4f4030b4701e5e935969c410f3594288fd8fa58abf84742d104cb6213bd8c",
       "first_seen_at": "2026-12-03T13:22:40+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "d4296f2df316cf7c7cda06fa1cd722c8079c96dc318c2a0e1cfe6d248f90ecf3",
       "version": 1,
       "eligible": false,
@@ -2615,7 +3033,7 @@
       "fetched_at": "2026-12-03T13:22:40+00:00",
       "raw_sha256": "c6a4f4030b4701e5e935969c410f3594288fd8fa58abf84742d104cb6213bd8c",
       "first_seen_at": "2026-12-03T13:22:40+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "3beeb8930f3efb6e5cb6fc6ecd43f5402225f1c030928f08860dfb87ab05f1b6",
       "version": 1,
       "eligible": false,
@@ -2644,7 +3062,7 @@
       "fetched_at": "2026-12-03T13:22:40+00:00",
       "raw_sha256": "c6a4f4030b4701e5e935969c410f3594288fd8fa58abf84742d104cb6213bd8c",
       "first_seen_at": "2026-12-03T13:22:40+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "efc3f66f94b38016f0621a98d255637c51fd09e2cf4d5fab569cb3579e134cd3",
       "version": 1,
       "eligible": false,
@@ -2673,7 +3091,7 @@
       "fetched_at": "2026-12-02T10:50:19+00:00",
       "raw_sha256": "5badcb4a53a159cb08fa29d2c541ecfecef13ea55d83a86ef5eeee2e575a26f0",
       "first_seen_at": "2026-12-02T10:50:19+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "f69bf40f8321da5beea600683024baf63fd6ba4ed4d22af6f289c10d823da90f",
       "version": 1,
       "eligible": false,
@@ -2702,7 +3120,7 @@
       "fetched_at": "2026-12-02T10:50:19+00:00",
       "raw_sha256": "5badcb4a53a159cb08fa29d2c541ecfecef13ea55d83a86ef5eeee2e575a26f0",
       "first_seen_at": "2026-12-02T10:50:19+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "555150438432cc1201cbdaaaf209edf90debe385753c19da4135e64517677f41",
       "version": 1,
       "eligible": false,
@@ -2731,7 +3149,7 @@
       "fetched_at": "2026-12-02T10:50:19+00:00",
       "raw_sha256": "e8275cd98cd802baba497c1247609eb291fabec859e4befbe3a02519e6ef93a6",
       "first_seen_at": "2026-12-02T10:50:19+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "4900b553984202f6480b2864461855d25dc1f400760f69bb8bca302f1ad8fbe9",
       "version": 1,
       "eligible": false,
@@ -2760,7 +3178,7 @@
       "fetched_at": "2026-12-02T10:50:19+00:00",
       "raw_sha256": "eddd3cd3dd4cec5bfa78b982995580e9bf996ac47e901d70c0cdf1c869a69f00",
       "first_seen_at": "2026-12-02T10:50:19+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "c93bb7271cd737b0ebf588eac78a31cebb0d884eab4f4ce27953ece64c2d4141",
       "version": 1,
       "eligible": false,
@@ -2789,7 +3207,7 @@
       "fetched_at": "2026-12-01T11:47:38+00:00",
       "raw_sha256": "4b4497b5958fc253eaeb8d3f9dee4fc2fdcb507c072d147bc5ed9705c8923b95",
       "first_seen_at": "2026-12-01T11:47:38+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "945f7536fed9cc56908e292429fbc4179a3a2ba63dfce7c3c7c3349e0e35d9be",
       "version": 1,
       "eligible": false,
@@ -4282,7 +4700,7 @@
       "fetched_at": "2026-11-30T22:31:41+00:00",
       "raw_sha256": "a62957e3a98ba2444738ceaa8c2264a5926295d6fc520239f7db0a4b509d8e8d",
       "first_seen_at": "2026-11-30T22:31:41+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "ed2c2c0577dc899c94cd04a694cc9aef989c4ee0265fb334b5aaf3ee10fbbf34",
       "version": 1,
       "eligible": false,
@@ -4311,7 +4729,7 @@
       "fetched_at": "2026-11-30T22:31:41+00:00",
       "raw_sha256": "a62957e3a98ba2444738ceaa8c2264a5926295d6fc520239f7db0a4b509d8e8d",
       "first_seen_at": "2026-11-30T22:31:41+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "b296bdb03cb832244eebd764ac62c7592c4e7c8f60fe80eac7de757960b4efdc",
       "version": 1,
       "eligible": false,
@@ -4340,7 +4758,7 @@
       "fetched_at": "2026-11-30T22:31:41+00:00",
       "raw_sha256": "37eff09dc77f8df812d1165a912f933e35c5b40ff16a348c2d6417b679e44cf0",
       "first_seen_at": "2026-11-30T22:31:41+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "a507f625dcdba99209da3bf04064ecaee0fbb03676edef77623fae28fc272d35",
       "version": 1,
       "eligible": false,
@@ -4369,7 +4787,7 @@
       "fetched_at": "2026-11-28T10:25:03+00:00",
       "raw_sha256": "1845b1a13285ff48b52e9fa91ab36f83939468ccd3840cc71b124a65db2bdf0d",
       "first_seen_at": "2026-11-28T10:25:03+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "143b6a48805254ddc0269a0dbd77640c4f122f1982d24b16246d8f9ecb6f58b0",
       "version": 1,
       "eligible": false,
@@ -4398,7 +4816,7 @@
       "fetched_at": "2026-11-27T18:57:39+00:00",
       "raw_sha256": "a6b8144e82c1315ca98533f73828d8f617675ca0771482c54e4e76ca8b134d5e",
       "first_seen_at": "2026-11-27T18:57:39+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "8aeacfad4bea7c690d42b48b40ee418f251ce07b87cfd97d4ecfcf4145fb419d",
       "version": 1,
       "eligible": false,
@@ -4456,7 +4874,7 @@
       "fetched_at": "2026-11-26T15:13:38+00:00",
       "raw_sha256": "391cf45662dbcfa0c1f6f1871d5f580446048bae8863e223eefe56565e1fc74f",
       "first_seen_at": "2026-11-26T15:13:38+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "e4e4f7e074f994020913185ab86deb55872bac805b45436680aece74cc7cba44",
       "version": 1,
       "eligible": false,
@@ -4485,7 +4903,7 @@
       "fetched_at": "2026-11-30T22:31:41+00:00",
       "raw_sha256": "37eff09dc77f8df812d1165a912f933e35c5b40ff16a348c2d6417b679e44cf0",
       "first_seen_at": "2026-11-26T15:13:38+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "470145f38c70080d21677d345a429706e61d6ce2de9c2c95dc1b39d8134a1f5d",
       "version": 2,
       "eligible": false,
@@ -4543,7 +4961,7 @@
       "fetched_at": "2026-11-26T15:13:38+00:00",
       "raw_sha256": "391cf45662dbcfa0c1f6f1871d5f580446048bae8863e223eefe56565e1fc74f",
       "first_seen_at": "2026-11-26T15:13:38+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "907d2af76c1b289c0c02a1768da769637f9000e9d1856af9b8db1c1b6f447acf",
       "version": 1,
       "eligible": false,
@@ -4572,7 +4990,7 @@
       "fetched_at": "2026-11-25T22:31:09+00:00",
       "raw_sha256": "b0b75fbd438ed27fdec21887552a2f62840b97c2b5cea90553c9be9590a3bf3d",
       "first_seen_at": "2026-11-25T22:31:09+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "18cdc484fa3655481562e04e45093aeed03d95f94c332fe00dba2bcec97aaa12",
       "version": 1,
       "eligible": false,
@@ -4601,7 +5019,7 @@
       "fetched_at": "2026-11-25T22:31:09+00:00",
       "raw_sha256": "b0b75fbd438ed27fdec21887552a2f62840b97c2b5cea90553c9be9590a3bf3d",
       "first_seen_at": "2026-11-25T22:31:09+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "0abb3ec790f3800c07ed81aca69e9bd09edaadd2b7384faad1242c6edf5f875b",
       "version": 1,
       "eligible": false,
@@ -4659,7 +5077,7 @@
       "fetched_at": "2026-11-25T12:52:27+00:00",
       "raw_sha256": "5a867b66372e0375ead386006c5611376732d874f7873eb597a3b0289f6ae77a",
       "first_seen_at": "2026-11-25T12:52:27+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "b529ee6624b0c79cec4c38e1e35e9762d608abc9f160357f004566cb740a42d5",
       "version": 1,
       "eligible": false,
@@ -4717,7 +5135,7 @@
       "fetched_at": "2026-11-25T02:26:28+00:00",
       "raw_sha256": "0684e9111c8b2bd5f1ecf4b55535393824cd8e7ce2019ed1ef3ac89ae6df0670",
       "first_seen_at": "2026-11-25T02:26:28+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "39f8e61da0a98b68979e57ac91c6b74b31df6b099bde88d4d5727db375e46cff",
       "version": 1,
       "eligible": false,
@@ -4746,7 +5164,7 @@
       "fetched_at": "2026-11-24T17:42:44+00:00",
       "raw_sha256": "0edd6f395108f8815fc0c66de32fbe540a01d6cf19cf98f8ad90ad66bacee586",
       "first_seen_at": "2026-11-24T17:42:44+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "2872201eacc7a4961a5077a552864f7c44976e68bc9556d3b20c7f0b09acf517",
       "version": 1,
       "eligible": false,
@@ -5193,7 +5611,7 @@
       "fetched_at": "2026-11-23T21:21:52+00:00",
       "raw_sha256": "49a0d04a0d7be4e1d3ac6d50d8afed14b278e728a7a2369e4d7a3c00f546ed94",
       "first_seen_at": "2026-11-23T21:21:52+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "56dc65bdb8f38578ac8ac9e25f9751966dd302d5656b9fae5f3a0990b9750e49",
       "version": 1,
       "eligible": false,
@@ -5251,7 +5669,7 @@
       "fetched_at": "2026-11-21T01:33:51+00:00",
       "raw_sha256": "72529d13594fbe7456a5701eb087c253b2cff213510b8d76e442bd97d570aa4e",
       "first_seen_at": "2026-11-21T01:33:51+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "129d8c09d6d70a90b4a4f02c225ef5031cf412133150ae94d68e4e1df784f047",
       "version": 1,
       "eligible": false,
@@ -5280,7 +5698,7 @@
       "fetched_at": "2026-11-20T20:16:07+00:00",
       "raw_sha256": "01abb19d2cf3e4e5b23a5fe65ef0b3f1feb46225aff1bc8ddc6c40984e587a9d",
       "first_seen_at": "2026-11-20T20:16:07+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "453e0230e8cc085dfeca9da3cb3ecb12dd85425651f50063c88e7274ef8dbd42",
       "version": 1,
       "eligible": false,
@@ -5367,7 +5785,7 @@
       "fetched_at": "2026-11-19T21:32:00+00:00",
       "raw_sha256": "e06ed627f6fa071162b75adb70e830b2f5c343a52b30aa0e345055023dd3aaf5",
       "first_seen_at": "2026-11-19T21:32:00+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "4cc6fcd6044168130e72b44483d35dee1e913a2962e13b82a13fa89f31ef9a94",
       "version": 1,
       "eligible": false,
@@ -5396,7 +5814,7 @@
       "fetched_at": "2026-11-19T13:03:38+00:00",
       "raw_sha256": "70b89f91376c7b3fee5ec00a8d3d3ab64b8b5784f4e16b262c3044355ff29dc2",
       "first_seen_at": "2026-11-19T13:03:38+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "6f72fd0553c07f8f6155484e2f66ffb4ff1f2452dbd40b4d6fc560b5a3711672",
       "version": 1,
       "eligible": false,
@@ -5425,7 +5843,7 @@
       "fetched_at": "2026-11-19T13:03:38+00:00",
       "raw_sha256": "70b89f91376c7b3fee5ec00a8d3d3ab64b8b5784f4e16b262c3044355ff29dc2",
       "first_seen_at": "2026-11-19T13:03:38+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "73ea21481e34b91c44108f82e432dc86e4521e55ac3d3cb15bbe08458df46fd0",
       "version": 1,
       "eligible": false,
@@ -5512,7 +5930,7 @@
       "fetched_at": "2026-11-18T21:55:35+00:00",
       "raw_sha256": "37dd749fb9a477a979204d94a5aa7fd6720d71e514e2fbfd03edd26bccb52680",
       "first_seen_at": "2026-11-18T21:55:35+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "8cfa69e576b05d4bb426a1ea2df7ed273b3e6e67f126e21bdcb0369702d217ed",
       "version": 1,
       "eligible": false,
@@ -6162,7 +6580,7 @@
       "fetched_at": "2026-11-13T22:36:49+00:00",
       "raw_sha256": "e3409b4269304eb422bd6fecf3317fbfb21de7f280477dc0237fda091f0125c4",
       "first_seen_at": "2026-11-13T22:36:49+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "cce4d3cad8304711864b9e239642cc6c50c2bf0225e1a78e263e1b7dbe9d9dde",
       "version": 1,
       "eligible": false,
@@ -6197,7 +6615,7 @@
       "fetched_at": "2026-11-13T16:21:33+00:00",
       "raw_sha256": "ddb302dc5bb9faa536befd719b9c56a50a60cc904685036fdc9c3d4a3888b915",
       "first_seen_at": "2026-11-13T16:21:33+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "4c0fa497134f57f9a6325b030fbc73e12a83c248e698eb7b7e16271f6e234469",
       "version": 1,
       "eligible": false,
@@ -6226,7 +6644,7 @@
       "fetched_at": "2026-11-13T16:21:33+00:00",
       "raw_sha256": "8d950d5f5349e767051c2176f748c5b691f5dd73f47a0c604196c6318ca4ea13",
       "first_seen_at": "2026-11-13T16:21:33+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "44a9bfe683ea316c617f190349ee0e21d1f09d158cd752a6c2d2bace0b89fa95",
       "version": 1,
       "eligible": false,
@@ -6284,7 +6702,7 @@
       "fetched_at": "2026-11-12T18:54:49+00:00",
       "raw_sha256": "20db6e1df9971507f4ce0c85961f8f44b73b5545b5feda53f88e43a65c0a38d8",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "9a70c3cc1ca02e28b3a9fa89840f1c0ac93a466e00dc9c2b88727d6bd1a134d0",
       "version": 1,
       "eligible": false,
@@ -6313,7 +6731,7 @@
       "fetched_at": "2026-11-12T18:54:49+00:00",
       "raw_sha256": "20db6e1df9971507f4ce0c85961f8f44b73b5545b5feda53f88e43a65c0a38d8",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "6b2e70ac4c8fc77c37f8ceacc2694ba39f7a0e808d61703d9b9c05637e4a85c1",
       "version": 1,
       "eligible": false,
@@ -6342,7 +6760,7 @@
       "fetched_at": "2026-11-12T18:54:49+00:00",
       "raw_sha256": "20db6e1df9971507f4ce0c85961f8f44b73b5545b5feda53f88e43a65c0a38d8",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "a406781c6acca536fbe093d7a61cf8755f8a77ec3e9268b25dc3e3f12471d5ee",
       "version": 1,
       "eligible": false,
@@ -6667,7 +7085,7 @@
       "fetched_at": "2026-11-10T17:49:50+00:00",
       "raw_sha256": "65b1b650bd45865bbab739c986f20ce5ebbf7bbeb6a995cbe976071c4ac45991",
       "first_seen_at": "2026-11-10T17:49:50+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "b4383129c75cc1bb65ff25a0e8ecb3d7dbbb174333b3051bc68d06e80cfdea68",
       "version": 1,
       "eligible": false,
@@ -7114,7 +7532,7 @@
       "fetched_at": "2026-11-10T02:07:40+00:00",
       "raw_sha256": "d5573cf95f376d9cf91b0c7ebf375650d330523752e990fd5da38ff2cc50f91d",
       "first_seen_at": "2026-11-10T02:07:40+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "84360a54d65596a19100d01e143db79a99a4abe2e13ac0880a8d38147214e2a4",
       "version": 1,
       "eligible": false,
@@ -7433,7 +7851,7 @@
       "fetched_at": "2026-11-05T18:44:50+00:00",
       "raw_sha256": "0848e80fa7c4d66ac1ff2e51f8d3eea7ef35a26758ca52c1a92c9490059274b4",
       "first_seen_at": "2026-11-05T18:44:50+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "ab5c3187cb6fc1a2ae9b6b1215e20fef6df887ec2e1ccdce16fd461853c84859",
       "version": 1,
       "eligible": false,
@@ -7462,7 +7880,7 @@
       "fetched_at": "2026-11-05T18:44:50+00:00",
       "raw_sha256": "a40f52ca3ae219f612aa048fc0d2d66346c37570c901a2658187b67d78297ce7",
       "first_seen_at": "2026-11-05T18:44:50+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "b1ef6837560286ed04854804410346e6032cabf6084418b4fa6936adaa436b71",
       "version": 1,
       "eligible": false,
@@ -7636,7 +8054,7 @@
       "fetched_at": "2026-11-04T21:52:12+00:00",
       "raw_sha256": "3edcc64c57c21fdd5b7ec9d969b0598d5e78f3142ee1eb6057e51ab4caa16450",
       "first_seen_at": "2026-11-04T21:52:12+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "5268ac38a53168d82f871811b8d3f731f24b55cfba2a404acffc5f6bb1982ae6",
       "version": 1,
       "eligible": false,
@@ -7810,7 +8228,7 @@
       "fetched_at": "2026-11-03T10:51:32+00:00",
       "raw_sha256": "6a53e2c4e513531d46b0e27f353067c6361e9d156798b1b0d5348644fdd347c9",
       "first_seen_at": "2026-11-03T10:51:32+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "bd1d23269ae6254648a43a55953381ea49c450b53846ce93782b62f26ec7830d",
       "version": 1,
       "eligible": false,
@@ -9738,7 +10156,7 @@
       "fetched_at": "2026-10-29T23:58:30+00:00",
       "raw_sha256": "0abcea157e853bd27cd2a852eb0e83e201367139bfcd73c4c2be747592a22547",
       "first_seen_at": "2026-10-29T23:58:30+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "35f4b8c44387c895d08e13d32b9901a4f6722d3ce1726529ab662934c3b1dd7c",
       "version": 1,
       "eligible": false,
@@ -9796,7 +10214,7 @@
       "fetched_at": "2026-10-29T14:17:36+00:00",
       "raw_sha256": "258fe63b5f3d367325e69ccb25cc56310085623d4feb2506b858f1ad7b7e6f5a",
       "first_seen_at": "2026-10-29T14:17:36+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "adb72ae76747c866e4f64a5e1a167a8306e5fbbf3c63743b7d8d7bb0fc4259ca",
       "version": 1,
       "eligible": false,
@@ -9883,7 +10301,7 @@
       "fetched_at": "2026-10-29T14:17:36+00:00",
       "raw_sha256": "258fe63b5f3d367325e69ccb25cc56310085623d4feb2506b858f1ad7b7e6f5a",
       "first_seen_at": "2026-10-29T14:17:36+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "14a96eb6ce7fb946583ea9f54b89234e4a32e8061d2a20ba80b6645837d0375f",
       "version": 1,
       "eligible": false,
@@ -9970,7 +10388,7 @@
       "fetched_at": "2026-10-28T16:01:32+00:00",
       "raw_sha256": "ebcdd6385640b97c2ebffc85b537594af55ae9bd745cfe2636d241e7ac05ff15",
       "first_seen_at": "2026-10-28T16:01:32+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "768390c07d059234e8fe4197b9c32c5b60280597a93c11d6c8859b7c11c8875b",
       "version": 1,
       "eligible": false,
@@ -10591,7 +11009,7 @@
       "fetched_at": "2026-10-22T22:20:17+00:00",
       "raw_sha256": "04be4962e95aff0d1e747c65e9a140f7c50dbb6db2aeefc9d3855245dd3eafc5",
       "first_seen_at": "2026-10-22T22:20:17+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "492f1aec3ce63da6d9ad806c27a71a289e3f4251446e4a78787ac0390391589a",
       "version": 1,
       "eligible": false,
@@ -10620,7 +11038,7 @@
       "fetched_at": "2026-10-23T13:25:50+00:00",
       "raw_sha256": "c908b93d74ad1c2b256b1756774b0a1bb3b75394a253cc7aa0284b23d48ae083",
       "first_seen_at": "2026-10-23T13:25:50+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "c9f5f45a7ba9475f14f846549f0ff09f6184cfeb2b8c7f010049dc85851570e2",
       "version": 1,
       "eligible": false,
@@ -11299,7 +11717,7 @@
       "fetched_at": "2026-10-16T12:24:08+00:00",
       "raw_sha256": "df4dac6796b4d56a9c93d039b1f6499846e7550d2618e0b59a873abc3f539b3a",
       "first_seen_at": "2026-10-16T12:24:08+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "701f63a427f346ce89cee88787443bccf49326ea29ec9fbe123b09003eb13b08",
       "version": 1,
       "eligible": false,
@@ -11363,7 +11781,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "e14b775e46f77f117f5700dc84a7d320951f9f83da75841b513b68de144c262f",
       "version": 1,
       "eligible": false,
@@ -11392,7 +11810,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "a529596696efd59af52803418cdbcc071f2c043bf172483915638b510b274cc6",
       "version": 1,
       "eligible": false,
@@ -11746,7 +12164,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "e58ca492d5138220741bcf13bbf4b021138d122321d6e1731f5182a2b06f1318",
       "version": 1,
       "eligible": false,
@@ -12280,7 +12698,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "8d35e653a4f81a00e1e8df17d075b531a38e6c055d85374686dddf4a6f124a4a",
       "version": 1,
       "eligible": false,
@@ -12512,7 +12930,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "a1147a06098386dd824c4836e0b6f071d32a5110b1dc74aa54639869651b899e",
       "version": 1,
       "eligible": false,
@@ -12570,7 +12988,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "09f60c3783ebd8ac42c0bd4d0ca74de7e0f279966dead18a9f52b2ea193d0c80",
       "version": 1,
       "eligible": false,
@@ -12599,7 +13017,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "6ab6adddfe08a8cfb4fba61912a0a09aafe77d38ff91d0eba0092d63467cc363",
       "version": 1,
       "eligible": false,
@@ -12628,7 +13046,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "71fa861dff1b1c8fb8b282d7954030839c6511c0ba79c67c192491e8aeb36f37",
       "version": 1,
       "eligible": false,
@@ -12657,7 +13075,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "62ab9b2c0140d72ce6e5593a9cf58bb8dee6fb9bc6199929a8fb42d046f79c5e",
       "version": 1,
       "eligible": false,
@@ -12831,7 +13249,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "21a7ff906506b1fb22abd29a3519c704c22ea405a95de1b86192604c660de8d8",
       "version": 1,
       "eligible": false,
@@ -13237,7 +13655,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "38e58aed4c25f202452756255a54a25b202153954ca59cbe1a570f93acbfedcd",
       "version": 1,
       "eligible": false,
@@ -13440,7 +13858,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "90248838065f818a4f1f96f8b2ae469f335970972ba7ad4a094452c67d553321",
       "version": 1,
       "eligible": false,
@@ -13643,7 +14061,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "63f7593d3aea34613399d58f3a76dae42d08bb5f83c5595e46695fba93460da5",
       "version": 1,
       "eligible": false,
@@ -13933,7 +14351,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "3898ad27f6e62cb304e746ffdf23cf37d7fc2fcef60440554f31146d851e3e84",
       "version": 1,
       "eligible": false,
@@ -14165,7 +14583,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "84432d1b2d61d50e3757de32bbabc1ac55734e5895e31719148da9a950759321",
       "version": 1,
       "eligible": false,
@@ -14194,7 +14612,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "091781359c9d8d836ce021357ed1be5142c5348f044573e266777eb18a62bc72",
       "version": 1,
       "eligible": false,
@@ -14223,7 +14641,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "d0b4529c39a55b9fb5212887d690775273ff56f7835bd3576e696e24e6e5db13",
       "version": 1,
       "eligible": false,
@@ -14310,7 +14728,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "7680a6f0ceefffb382d28118c6664a2cf97321e87a6a05bf50a2bcb6abe47246",
       "version": 1,
       "eligible": false,
@@ -14426,7 +14844,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "12c6c81878d4458d005b35c2e66df5f49029e3ff41cb4e02f59bf64dc59a8000",
       "version": 1,
       "eligible": false,
@@ -14455,7 +14873,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "58904e25f98194031e4025b2494bad6a339c28891f44093b6a4063949238fc88",
       "version": 1,
       "eligible": false,
@@ -14484,7 +14902,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "898dcad9f2d218cec73abbb740da31026b8ad26384b0a3cb9da03eb30a12a5a1",
       "version": 1,
       "eligible": false,
@@ -14513,7 +14931,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "843487ec21066213605836fffbcaf054ebb10f3ab3af1ffe5ae11e12602afbed",
       "version": 1,
       "eligible": false,
@@ -14542,7 +14960,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "901153ef9dc39535f04ef7859241fc0632566e57d179492182c8c728fa6dab06",
       "version": 1,
       "eligible": false,
@@ -14571,7 +14989,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "e2e5a2494b073ebf03c9ce8da7b86a301dfc675d972ea0da8beae7c12ff30d21",
       "version": 1,
       "eligible": false,
@@ -14687,7 +15105,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "eb193042c2d7a22268cddb8d0c3644471f512c714c5309d54ff32ca2381a96f2",
       "version": 1,
       "eligible": false,
@@ -15526,7 +15944,7 @@
       "fetched_at": "2026-12-11T03:25:12+00:00",
       "raw_sha256": "dd054c8dd9a8eaeeab81e22b3a23cddf13c3014803871774ef2885c30bb9487b",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "7715eeb5a1272e23c464fba35b5d8fbd2decf6a408d5797325003c54a32bc890",
       "version": 3,
       "eligible": false,
@@ -15554,7 +15972,7 @@
       "fetched_at": "2026-12-11T03:25:12+00:00",
       "raw_sha256": "dd054c8dd9a8eaeeab81e22b3a23cddf13c3014803871774ef2885c30bb9487b",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "e3399dbaf2a095dc1b3ba6552878665e1480a58c6d2e925ed99a586f3cc78fad",
       "version": 3,
       "eligible": false,
@@ -15582,7 +16000,7 @@
       "fetched_at": "2026-12-11T03:25:12+00:00",
       "raw_sha256": "dd054c8dd9a8eaeeab81e22b3a23cddf13c3014803871774ef2885c30bb9487b",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "3e4d49959299b8bb57d6e25f9ee3f52b0c43973279f5214a7bf8513d74f73b54",
       "version": 3,
       "eligible": false,
@@ -15610,7 +16028,7 @@
       "fetched_at": "2026-12-11T03:25:12+00:00",
       "raw_sha256": "dd054c8dd9a8eaeeab81e22b3a23cddf13c3014803871774ef2885c30bb9487b",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "e48586f29c43b415121cc80a687fa8d3135ef8a93f9f3d2b08527ff7ca12571e",
       "version": 3,
       "eligible": false,
@@ -15638,7 +16056,7 @@
       "fetched_at": "2026-12-11T03:25:12+00:00",
       "raw_sha256": "dd054c8dd9a8eaeeab81e22b3a23cddf13c3014803871774ef2885c30bb9487b",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "b90bc42f475b634d62ef5fc98e1238cd2be6091d838a06d1f8661635ea8966db",
       "version": 3,
       "eligible": false,
@@ -17178,7 +17596,7 @@
       "fetched_at": "2026-12-11T03:25:12+00:00",
       "raw_sha256": "dd054c8dd9a8eaeeab81e22b3a23cddf13c3014803871774ef2885c30bb9487b",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "25b08bf14c754fa3c1b538bc12390ebabda275a3256aa5c9375e58021966e4f1",
       "version": 2,
       "eligible": false,
@@ -17206,7 +17624,7 @@
       "fetched_at": "2026-12-11T03:25:12+00:00",
       "raw_sha256": "dd054c8dd9a8eaeeab81e22b3a23cddf13c3014803871774ef2885c30bb9487b",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "f080f531ec09a48915725d9b7f8e171bb259a2b3feb0cf0d86e29934eac899e5",
       "version": 2,
       "eligible": false,
@@ -17234,7 +17652,7 @@
       "fetched_at": "2026-12-11T03:25:12+00:00",
       "raw_sha256": "dd054c8dd9a8eaeeab81e22b3a23cddf13c3014803871774ef2885c30bb9487b",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "9c24ae54108cb47d0e3e41d6e82d6a1231f49fdd7753bc7dfab412c94d074a7c",
       "version": 2,
       "eligible": false,
@@ -17262,7 +17680,7 @@
       "fetched_at": "2026-12-11T03:25:12+00:00",
       "raw_sha256": "dd054c8dd9a8eaeeab81e22b3a23cddf13c3014803871774ef2885c30bb9487b",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-11T03:25:12+00:00",
+      "last_seen_at": "2026-12-11T20:51:05+00:00",
       "semantic_hash": "49f569f372962b1463cac340bf28f1fc921d273297abd4fb97811ac12fe5299c",
       "version": 2,
       "eligible": false,
@@ -18281,64 +18699,64 @@
     "bls": {
       "name": "BLS・公表資料",
       "url": "https://www.bls.gov/feed/bls_latest.rss",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "validated_fresh",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 1,
       "record_count": 1,
-      "last_transport_success_at": "2026-12-11T03:25:12+00:00",
+      "last_transport_success_at": "2026-12-11T20:51:05+00:00",
       "consecutive_failures": 0,
-      "sha256": "88543e33d6e047178e6971b4b413a3be4e86bdd912282b457de499a35bb2c4d9",
-      "etag": "\"0e9e070bc88dd1:0\"",
-      "last_modified": "Thu, 10 Dec 2026 15:38:02 GMT",
-      "newest_observation": "2026-12-10T15:37:57+00:00",
-      "last_validated_at": "2026-12-11T03:25:12+00:00",
-      "last_content_change_at": "2026-12-11T03:25:12+00:00",
+      "sha256": "a318dd6834351930de7f6475d5ba9d38f69f5b258f9a3de673a9020c8623bee3",
+      "etag": "\"80a83d748089dd1:0\"",
+      "last_modified": "Fri, 11 Dec 2026 15:01:09 GMT",
+      "newest_observation": "2026-12-11T15:01:02+00:00",
+      "last_validated_at": "2026-12-11T20:51:05+00:00",
+      "last_content_change_at": "2026-12-11T20:51:05+00:00",
       "fresh_records": 1,
       "document_url": "https://www.bls.gov/feed/bls_latest.rss"
     },
     "boe": {
       "name": "BoE・公表資料",
       "url": "https://www.bankofengland.co.uk/rss/news",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "validated_fresh",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 203,
-      "new_records": 0,
+      "attempts": 204,
+      "new_records": 1,
       "revisions": 0,
       "record_count": 50,
-      "last_transport_success_at": "2026-12-11T03:25:12+00:00",
+      "last_transport_success_at": "2026-12-11T20:51:05+00:00",
       "consecutive_failures": 0,
-      "sha256": "e9b83121f492053eac5b80f78199d5079a0c53795c62e16285fa9bee8cd811b5",
+      "sha256": "baf3426a8689130a0ea9c5e33cccc32fde0f378a541b0504dbab9b487f04f880",
       "etag": null,
       "last_modified": null,
-      "newest_observation": "2026-12-09T15:00:00+00:00",
-      "last_validated_at": "2026-12-11T03:25:12+00:00",
-      "last_content_change_at": "2026-12-09T20:55:05+00:00",
-      "fresh_records": 1,
+      "newest_observation": "2026-12-11T10:00:00+00:00",
+      "last_validated_at": "2026-12-11T20:51:05+00:00",
+      "last_content_change_at": "2026-12-11T20:51:05+00:00",
+      "fresh_records": 2,
       "document_url": "https://www.bankofengland.co.uk/rss/news"
     },
     "boj": {
       "name": "日銀・公表資料",
       "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "empty_valid_response",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
-      "last_transport_success_at": "2026-12-11T03:25:12+00:00",
+      "last_transport_success_at": "2026-12-11T20:51:05+00:00",
       "consecutive_failures": 0,
-      "sha256": "dcf9a3dc342c4beaaf709ba9949e3ed5daa1ae296b7a813939df454a8d5e9bdf",
+      "sha256": "415ccb26475f9042e133a2fa35c924eaf3dfcc9b836f6058be60034191637f94",
       "etag": null,
       "last_modified": null,
       "newest_observation": null,
@@ -18350,45 +18768,45 @@
     "cftc": {
       "name": "CFTC・6市場の区分別保有",
       "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
-      "status": "not_modified",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
+      "status": "validated_fresh",
       "error": null,
-      "http_status": 304,
+      "http_status": 200,
       "next_retry_at": null,
-      "attempts": 203,
-      "new_records": 0,
+      "attempts": 204,
+      "new_records": 6,
       "revisions": 0,
-      "record_count": 0,
+      "record_count": 6,
       "consecutive_failures": 0,
-      "last_transport_success_at": "2026-12-11T03:25:12+00:00",
-      "sha256": "fb8e7a6bf2b528b434a0f0650e8cb0061e5be29f605912256fb16d1cc11b4ba6",
+      "last_transport_success_at": "2026-12-11T20:51:05+00:00",
+      "sha256": "3d5642ba4419a02a26d3fc11edf9ae4f3f060060a31451299ef520869590c862",
       "etag": null,
-      "last_modified": "Fri, 04 Dec 2026 20:27:38 GMT",
-      "newest_observation": "2026-12-01",
-      "last_validated_at": "2026-12-05T00:56:15+00:00",
-      "last_content_change_at": "2026-12-05T00:56:15+00:00",
+      "last_modified": "Fri, 11 Dec 2026 20:26:52 GMT",
+      "newest_observation": "2026-12-08",
+      "last_validated_at": "2026-12-11T20:51:05+00:00",
+      "last_content_change_at": "2026-12-11T20:51:05+00:00",
       "fresh_records": 6,
       "document_url": "https://www.cftc.gov/dea/options/financial_lof.htm"
     },
     "cpi": {
       "name": "米CPI・公表値",
       "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "validated_fresh",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 203,
-      "new_records": 1,
+      "attempts": 204,
+      "new_records": 0,
       "revisions": 0,
       "record_count": 1,
-      "last_transport_success_at": "2026-12-11T03:25:12+00:00",
+      "last_transport_success_at": "2026-12-11T20:51:05+00:00",
       "consecutive_failures": 0,
       "sha256": "c831c8a061839f609b571c688cbd267491a23b4f3b5e30a3ad16f4e9abd1353d",
       "etag": null,
       "last_modified": null,
       "newest_observation": "2026-12-10T13:30:00+00:00",
-      "last_validated_at": "2026-12-11T03:25:12+00:00",
+      "last_validated_at": "2026-12-11T20:51:05+00:00",
       "last_content_change_at": "2026-12-11T03:25:12+00:00",
       "fresh_records": 1,
       "document_url": "https://www.bls.gov/news.release/cpi.nr0.htm"
@@ -18396,68 +18814,68 @@
     "ecb": {
       "name": "ECB・公表資料",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "validated_fresh",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 15,
-      "last_transport_success_at": "2026-12-11T03:25:12+00:00",
+      "last_transport_success_at": "2026-12-11T20:51:05+00:00",
       "consecutive_failures": 0,
       "sha256": "3cd7cb74df3c57a18679efb07a3a95e735fce9093373308f1c53036e162099da",
-      "etag": "\"myra-f24e402b\"",
+      "etag": "\"myra-2a0fe635\"",
       "last_modified": null,
       "newest_observation": "2026-12-10T07:00:00+00:00",
-      "last_validated_at": "2026-12-11T03:25:12+00:00",
+      "last_validated_at": "2026-12-11T20:51:05+00:00",
       "last_content_change_at": "2026-12-10T09:34:16+00:00",
-      "fresh_records": 3,
+      "fresh_records": 2,
       "document_url": "https://www.ecb.europa.eu/rss/press.html"
     },
     "fed": {
       "name": "FRB・公表資料",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "validated_fresh",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 1,
       "revisions": 0,
       "record_count": 20,
-      "last_transport_success_at": "2026-12-11T03:25:12+00:00",
+      "last_transport_success_at": "2026-12-11T20:51:05+00:00",
       "consecutive_failures": 0,
-      "sha256": "d18d178bd2a057721104c471f3b94523fcc3d75d7ac56b362af464174309a5d1",
-      "etag": "\"db39c388c688dd1:0\"",
-      "last_modified": "Thu, 10 Dec 2026 16:50:17 GMT",
-      "newest_observation": "2026-12-10T16:45:00+00:00",
-      "last_validated_at": "2026-12-11T03:25:12+00:00",
-      "last_content_change_at": "2026-12-11T03:25:12+00:00",
-      "fresh_records": 3,
+      "sha256": "542076575293f16977f10e32de2ee14679b312c20cf47f5faa8eb8d9405056da",
+      "etag": "W/\"9ee4cab48889dd1:0\"",
+      "last_modified": "Fri, 11 Dec 2026 16:00:13 GMT",
+      "newest_observation": "2026-12-11T16:00:00+00:00",
+      "last_validated_at": "2026-12-11T20:51:05+00:00",
+      "last_content_change_at": "2026-12-11T20:51:05+00:00",
+      "fresh_records": 4,
       "document_url": "https://www.federalreserve.gov/feeds/press_all.xml"
     },
     "ing": {
       "name": "ING・予想表",
       "url": "https://think.ing.com/forecasts/",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "validated_but_stale",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
-      "revisions": 9,
+      "revisions": 0,
       "record_count": 9,
-      "last_transport_success_at": "2026-12-11T03:25:12+00:00",
+      "last_transport_success_at": "2026-12-11T20:51:05+00:00",
       "consecutive_failures": 0,
-      "sha256": "dd054c8dd9a8eaeeab81e22b3a23cddf13c3014803871774ef2885c30bb9487b",
+      "sha256": "825120bb59b3fccc2219523ace29f7af4fee834790470dc92a67e7864c901617",
       "etag": null,
-      "last_modified": "Fri, 11 Dec 2026 03:24:11 GMT",
+      "last_modified": "Fri, 11 Dec 2026 20:49:47 GMT",
       "newest_observation": null,
-      "last_validated_at": "2026-12-11T03:25:12+00:00",
+      "last_validated_at": "2026-12-11T20:51:05+00:00",
       "last_content_change_at": "2026-12-11T03:25:12+00:00",
       "fresh_records": 0,
       "document_url": "https://think.ing.com/forecasts/"
@@ -18465,16 +18883,16 @@
     "mufg": {
       "name": "MUFG・月次予想表",
       "url": "https://www.mufgresearch.com/fx/",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "format_error",
       "error": "ValueError: latest_document_link_not_found",
       "http_status": null,
-      "next_retry_at": "2026-12-11T07:25:12+00:00",
-      "attempts": 203,
+      "next_retry_at": "2026-12-12T00:51:05+00:00",
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_transport_success_at": "2026-12-10T09:34:16+00:00",
       "sha256": "aa7fd249306b960aad23409e8e9bb614ac972fbce9ad64df1253c4423d9858af",
       "etag": null,
@@ -18488,22 +18906,22 @@
     "ppi": {
       "name": "米PPI・公表値",
       "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "validated_but_stale",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 1,
-      "last_transport_success_at": "2026-12-11T03:25:12+00:00",
+      "last_transport_success_at": "2026-12-11T20:51:05+00:00",
       "consecutive_failures": 0,
       "sha256": "2a8044e490e3acf6e5b2263c783f020f6372da33f28e52a3be0b79eb28860437",
       "etag": null,
       "last_modified": null,
       "newest_observation": "2026-11-13T13:30:00+00:00",
-      "last_validated_at": "2026-12-11T03:25:12+00:00",
+      "last_validated_at": "2026-12-11T20:51:05+00:00",
       "last_content_change_at": "2026-11-13T16:21:33+00:00",
       "fresh_records": 0,
       "document_url": "https://www.bls.gov/news.release/ppi.nr0.htm"
@@ -18511,16 +18929,16 @@
     "rba": {
       "name": "RBA・公表資料",
       "url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "not_modified",
       "error": null,
       "http_status": 304,
       "next_retry_at": null,
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
-      "last_transport_success_at": "2026-12-11T03:25:12+00:00",
+      "last_transport_success_at": "2026-12-11T20:51:05+00:00",
       "consecutive_failures": 0,
       "sha256": "81246f9432e0418cf9ff9ae86bfd0af5f16e7fa46bd85cf4bb2ceb8eb47899a4",
       "etag": null,
@@ -18528,18 +18946,18 @@
       "newest_observation": "2026-12-10T05:45:00+00:00",
       "last_validated_at": "2026-12-10T09:34:16+00:00",
       "last_content_change_at": "2026-12-10T09:34:16+00:00",
-      "fresh_records": 3,
+      "fresh_records": 2,
       "document_url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml"
     },
     "social_AUDJPY": {
       "name": "Bluesky・AUD/JPY",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=AUDJPY&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-12T03:25:12+00:00",
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0
@@ -18547,12 +18965,12 @@
     "social_AUDUSD": {
       "name": "Bluesky・AUD/USD",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=AUDUSD&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-12T03:25:12+00:00",
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
@@ -18561,12 +18979,12 @@
     "social_EURAUD": {
       "name": "Bluesky・EUR/AUD",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=EURAUD&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-12T03:25:12+00:00",
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0
@@ -18574,12 +18992,12 @@
     "social_EURGBP": {
       "name": "Bluesky・EUR/GBP",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=EURGBP&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-12T03:25:12+00:00",
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0
@@ -18587,12 +19005,12 @@
     "social_EURJPY": {
       "name": "Bluesky・EUR/JPY",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=EURJPY&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-12T03:25:12+00:00",
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0
@@ -18600,12 +19018,12 @@
     "social_EURUSD": {
       "name": "Bluesky・EUR/USD",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=EURUSD&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-12T03:25:12+00:00",
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
@@ -18614,12 +19032,12 @@
     "social_GBPAUD": {
       "name": "Bluesky・GBP/AUD",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=GBPAUD&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-12T03:25:12+00:00",
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0
@@ -18627,12 +19045,12 @@
     "social_GBPJPY": {
       "name": "Bluesky・GBP/JPY",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=GBPJPY&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-12T03:25:12+00:00",
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0
@@ -18640,12 +19058,12 @@
     "social_GBPUSD": {
       "name": "Bluesky・GBP/USD",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=GBPUSD&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-12T03:25:12+00:00",
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
@@ -18654,12 +19072,12 @@
     "social_USDJPY": {
       "name": "Bluesky・USD/JPY",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=USDJPY&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
-      "status": "failed",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
+      "status": "cooldown",
       "error": "HTTP 403",
       "http_status": 403,
       "next_retry_at": "2026-12-12T03:25:12+00:00",
-      "attempts": 203,
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
@@ -18668,16 +19086,16 @@
     "tankan": {
       "name": "日銀短観・企業の想定為替",
       "url": "https://www.boj.or.jp/statistics/tk/yoshi/index.htm",
-      "last_attempt_at": "2026-12-11T03:25:12+00:00",
+      "last_attempt_at": "2026-12-11T20:51:05+00:00",
       "status": "format_error",
       "error": "ValueError: tankan_publication_missing",
       "http_status": 200,
-      "next_retry_at": "2026-12-11T07:25:12+00:00",
-      "attempts": 203,
+      "next_retry_at": "2026-12-12T00:51:05+00:00",
+      "attempts": 204,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
-      "consecutive_failures": 178,
+      "consecutive_failures": 179,
       "document_url": "https://www.boj.or.jp/statistics/tk/yoshi/tk2609.htm"
     }
   },
@@ -20912,19 +21330,36 @@
       "prior_observed_at": null,
       "observed_at": null,
       "version": 2
+    },
+    {
+      "record_id": "8d22e927ad7cc1c167b7022b",
+      "seen_at": "2026-12-11T20:51:05+00:00",
+      "prior_payload": {
+        "title": "Major Economic Indicators Latest Numbers",
+        "currencies": [
+          "USD"
+        ],
+        "updated_at": null,
+        "direction": null,
+        "role": "official_release",
+        "importance": "未分類"
+      },
+      "new_payload": {
+        "title": "Major Economic Indicators Latest Numbers",
+        "currencies": [
+          "USD"
+        ],
+        "updated_at": null,
+        "direction": null,
+        "role": "official_release",
+        "importance": "未分類"
+      },
+      "prior_observed_at": "2026-12-10T15:37:57+00:00",
+      "observed_at": "2026-12-11T15:01:02+00:00",
+      "version": 20
     }
   ],
   "runs": [
-    {
-      "at": "2026-11-14T03:13:41+00:00",
-      "attempted": 22,
-      "transport_ok": 10,
-      "fresh_sources": 3,
-      "new_records": 0,
-      "revisions": 0,
-      "status": "partial",
-      "test_transport": false
-    },
     {
       "at": "2026-11-14T10:27:38+00:00",
       "attempted": 22,
@@ -21634,13 +22069,23 @@
       "revisions": 10,
       "status": "partial",
       "test_transport": false
+    },
+    {
+      "at": "2026-12-11T20:51:05+00:00",
+      "attempted": 22,
+      "transport_ok": 10,
+      "fresh_sources": 6,
+      "new_records": 8,
+      "revisions": 1,
+      "status": "partial",
+      "test_transport": false
     }
   ],
   "deployment": {
     "hosted": null,
     "scheduler_active": true,
     "status": "GitHub Actionsで収集。現在の公開URLからこの実行版を確認できれば配備済み。",
-    "run_url": "https://github.com/HSYN1003/hirameki-lab/actions/runs/48705627960",
+    "run_url": "https://github.com/HSYN1003/hirameki-lab/actions/runs/48873064219",
     "event": "schedule",
     "cadence": "毎時17分 UTC / 遅延あり"
   },
@@ -21649,5 +22094,5 @@
     "未契約の市場予想・オプション・X/Redditは創作しない",
     "データ整合テストは相場予測の的中率を測らない"
   ],
-  "snapshot_hash": "7b9ac275b5839bfe7958f242da0e3824af3036ec989428f427f6dc17594b0955"
+  "snapshot_hash": "97ce5d02189a6d6b824c3d2ee29d92bc80cb07d9671b338b6af013eee8024868"
 }
