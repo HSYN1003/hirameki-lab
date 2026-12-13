@@ -1,6 +1,6 @@
-通貨心理レーダー｜2026-12-13T02:52:35+00:00
+通貨心理レーダー｜2026-12-13T17:38:00+00:00
 
-鮮度・日付・形式を通過した資料：銀行1行、直接の投資家保有6ペア、指標1件、ニュース6件。
+鮮度・日付・形式を通過した資料：銀行1行、直接の投資家保有6ペア、指標0件、ニュース3件。
 
 投資家の直接保有を確認できた6ペア中、資産運用とレバレッジ型が逆向きなのは2ペア。
 
@@ -9,8 +9,6 @@
 取得/形式/巻戻しの問題が12系統。取得失敗は「新情報なし」としません。
 
 短期の方向判断は0/10ペアで根拠を確認。未確認ペアは保留し、上昇確率・安全点数は作りません。
-
-米CPI 総合/最終需要（2026-11・mom・SA）実績-0.1%。発表前保存の市場予想がないため、サプライズは計算しません。指標の強弱だけで為替の方向は断定しません。
 
 確認できた主な公表：FRB「Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank」 ／ BLS「Major Economic Indicators Latest Numbers」 ／ BoE「New rules ensure safeguards for insurers’ use of funded reinsurance」。
 
