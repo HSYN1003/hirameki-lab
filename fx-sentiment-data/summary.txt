@@ -1,6 +1,6 @@
-通貨心理レーダー｜2026-12-16T01:09:48+00:00
+通貨心理レーダー｜2026-12-16T12:22:09+00:00
 
-鮮度・日付・形式を通過した資料：銀行1行、直接の投資家保有6ペア、指標1件、ニュース3件。
+鮮度・日付・形式を通過した資料：銀行1行、直接の投資家保有6ペア、指標1件、ニュース4件。
 
 投資家の直接保有を確認できた6ペア中、資産運用とレバレッジ型が逆向きなのは2ペア。
 
@@ -12,7 +12,7 @@
 
 米PPI 総合/最終需要（2026-11・mom・SA）実績-0.1%。発表前保存の市場予想がないため、サプライズは計算しません。指標の強弱だけで為替の方向は断定しません。
 
-確認できた主な公表：BLS「Major Economic Indicators Latest Numbers」 ／ ECB「ECB selects design for new euro banknotes」 ／ ECB「ECB adopts opinions on appointment of its future President and two Executive Board members」。
+確認できた主な公表：BoE「Announcement of the publication of the Governor's interview transcript」 ／ BLS「Major Economic Indicators Latest Numbers」 ／ ECB「ECB selects design for new euro banknotes」。
 
 USD/JPY｜短期：判定保留｜同方向側（保有）
 銀行 2026-12-31：下方向（1行のみ）
