@@ -7,8 +7,8 @@
       "source": "bls",
       "publisher": "BLS",
       "url": "https://www.bls.gov/bls/",
-      "observed_at": "2026-12-15T13:32:47+00:00",
-      "published_at": "2026-12-15T13:32:47+00:00",
+      "observed_at": "2026-12-16T15:00:25+00:00",
+      "published_at": "2026-12-16T15:00:25+00:00",
       "date_precision": "second",
       "payload": {
         "title": "Major Economic Indicators Latest Numbers",
@@ -21,12 +21,12 @@
         "importance": "未分類"
       },
       "provenance": "https_validated",
-      "fetched_at": "2026-12-16T01:09:48+00:00",
-      "raw_sha256": "498e7ba63371c82eaecd65b4d148d361280964bbcec179444c31cf1a1df45f4e",
+      "fetched_at": "2026-12-16T21:42:47+00:00",
+      "raw_sha256": "7ef941eeed25a9692425bce2cb58f314c413e2bd58af5da7b748fb2d0bb99bc9",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T01:09:48+00:00",
-      "semantic_hash": "cbd3f172ce0ed3c6a30fb8e186ff68a5f1aa5939c97c2e87b55f64d20bf0e732",
-      "version": 21
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
+      "semantic_hash": "d2589755c5087571eac4a7e5e8729cc02d55882cab5b154ddbfa2ead13b8a98b",
+      "version": 22
     },
     "f3830ebbd151be49ceb8f6ab": {
       "id": "f3830ebbd151be49ceb8f6ab",
@@ -51,7 +51,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "e14b775e46f77f117f5700dc84a7d320951f9f83da75841b513b68de144c262f",
       "version": 1
     },
@@ -78,7 +78,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "a529596696efd59af52803418cdbcc071f2c043bf172483915638b510b274cc6",
       "version": 1
     },
@@ -105,7 +105,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "e58ca492d5138220741bcf13bbf4b021138d122321d6e1731f5182a2b06f1318",
       "version": 1
     },
@@ -132,7 +132,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "8d35e653a4f81a00e1e8df17d075b531a38e6c055d85374686dddf4a6f124a4a",
       "version": 1
     },
@@ -159,7 +159,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "a1147a06098386dd824c4836e0b6f071d32a5110b1dc74aa54639869651b899e",
       "version": 1
     },
@@ -186,7 +186,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "09f60c3783ebd8ac42c0bd4d0ca74de7e0f279966dead18a9f52b2ea193d0c80",
       "version": 1
     },
@@ -213,7 +213,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "6ab6adddfe08a8cfb4fba61912a0a09aafe77d38ff91d0eba0092d63467cc363",
       "version": 1
     },
@@ -240,7 +240,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "71fa861dff1b1c8fb8b282d7954030839c6511c0ba79c67c192491e8aeb36f37",
       "version": 1
     },
@@ -267,7 +267,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "62ab9b2c0140d72ce6e5593a9cf58bb8dee6fb9bc6199929a8fb42d046f79c5e",
       "version": 1
     },
@@ -294,7 +294,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "21a7ff906506b1fb22abd29a3519c704c22ea405a95de1b86192604c660de8d8",
       "version": 1
     },
@@ -321,7 +321,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "38e58aed4c25f202452756255a54a25b202153954ca59cbe1a570f93acbfedcd",
       "version": 1
     },
@@ -348,7 +348,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "90248838065f818a4f1f96f8b2ae469f335970972ba7ad4a094452c67d553321",
       "version": 1
     },
@@ -375,7 +375,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "63f7593d3aea34613399d58f3a76dae42d08bb5f83c5595e46695fba93460da5",
       "version": 1
     },
@@ -402,7 +402,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "3898ad27f6e62cb304e746ffdf23cf37d7fc2fcef60440554f31146d851e3e84",
       "version": 1
     },
@@ -429,7 +429,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "84432d1b2d61d50e3757de32bbabc1ac55734e5895e31719148da9a950759321",
       "version": 1
     },
@@ -456,7 +456,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "091781359c9d8d836ce021357ed1be5142c5348f044573e266777eb18a62bc72",
       "version": 1
     },
@@ -483,7 +483,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "d0b4529c39a55b9fb5212887d690775273ff56f7835bd3576e696e24e6e5db13",
       "version": 1
     },
@@ -510,7 +510,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "7680a6f0ceefffb382d28118c6664a2cf97321e87a6a05bf50a2bcb6abe47246",
       "version": 1
     },
@@ -537,7 +537,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "12c6c81878d4458d005b35c2e66df5f49029e3ff41cb4e02f59bf64dc59a8000",
       "version": 1
     },
@@ -564,7 +564,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "58904e25f98194031e4025b2494bad6a339c28891f44093b6a4063949238fc88",
       "version": 1
     },
@@ -591,7 +591,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "898dcad9f2d218cec73abbb740da31026b8ad26384b0a3cb9da03eb30a12a5a1",
       "version": 1
     },
@@ -618,7 +618,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "843487ec21066213605836fffbcaf054ebb10f3ab3af1ffe5ae11e12602afbed",
       "version": 1
     },
@@ -645,7 +645,7 @@
       "fetched_at": "2026-10-16T06:47:59+00:00",
       "raw_sha256": "08fa107e45e328c86537a190044fa07a9ecfbc58cc6f6cba1727ac24070031c2",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "901153ef9dc39535f04ef7859241fc0632566e57d179492182c8c728fa6dab06",
       "version": 1
     },
@@ -2404,7 +2404,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "f52ff40b4ae0beaea299fbf5c6b50e3f42fb56e818fcb28ce89db8d3a035d62c",
       "version": 4
     },
@@ -2430,7 +2430,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "271ac5e1a584789c2a12798b4a333d9aa0b3d742af6e59364ec809cf75b15ade",
       "version": 4
     },
@@ -2456,7 +2456,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "69e93cd8a8a8ad03e451ac22487dda9c118942b4c4a1af628431b99e485617fa",
       "version": 4
     },
@@ -2482,7 +2482,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "7c0b9303666021fdd3bd6c6837c8a02cd1bd1774a5c095e100759706eacb6063",
       "version": 4
     },
@@ -2508,7 +2508,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "65cd64780d9259e50da0d3c9ba613e23d1e270cdd23c50078421b4f77f144518",
       "version": 4
     },
@@ -2560,7 +2560,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "288bbfcc7c118ca19db6af4aec55352cea4a4c533f925837dd28265df97d0d3d",
       "version": 3
     },
@@ -2586,7 +2586,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "00b01e322b11f9d37270a68e70d117fe75ca69523fdd445512b61dbddedcb201",
       "version": 3
     },
@@ -2612,7 +2612,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "22ca9b1e42ea593e67b54610320ca33eff05c9c6069d43984f87e484bcabc792",
       "version": 3
     },
@@ -2638,7 +2638,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "20abed045c23f44b1942ab54d762362d8caf7cb20ba51225f9362ec473e86c26",
       "version": 3
     },
@@ -2664,7 +2664,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "3c79d69f8b7973160f695d7a222b07be2433e5f5301820bc088264081263ce6e",
       "version": 3
     },
@@ -2716,7 +2716,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "a808d70364f27b2ac80374ff31e947864c18885e6779c2477b2c020b308b6f71",
       "version": 3
     },
@@ -2742,7 +2742,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "8d2e220d88e372f5f31cbe92b651fc060126463a43422e10c3517cc5668bb7bf",
       "version": 3
     },
@@ -2768,7 +2768,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "5782a955fc2accef195ec4ef2ba7b8b8737a6129f693c7d32bb14ea59f11f644",
       "version": 3
     },
@@ -2794,7 +2794,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "ccc1bede322ea527f516779f8f031ac8deba5a1ab5b66e440a046e60538fb480",
       "version": 3
     },
@@ -2820,7 +2820,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "6f6b80232fd2d84a5696a5a04751409afeb9c4cb0393e8b80b1e10282087a21a",
       "version": 3
     },
@@ -2872,7 +2872,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "49cad9227167b392d5507bf11931a3f832ca717257a1491ee89caeaba25cd1c9",
       "version": 3
     },
@@ -2898,7 +2898,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "f2f0c0a8d41adcb12f3f2421be78f0eab677c85e5df37e2e30608c7e0ba897e4",
       "version": 3
     },
@@ -2924,7 +2924,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "ab544e287207cc180d2ae746ddfbc0769992aeb0841901b3b9c6cae02c0919a3",
       "version": 3
     },
@@ -2950,7 +2950,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "f8ecfceb65438c6be22c53ba51548ba865988c422ab928ec96afb574bd799652",
       "version": 3
     },
@@ -2976,7 +2976,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "5570909a4690e1871a6bb9a8db3f8b06200814eb933805a7e13eaad09076a86c",
       "version": 3
     },
@@ -3028,7 +3028,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "bd9e9994961b1d6e63135c96b5ef1f268fe34b7da37458cce574fe076741fa78",
       "version": 3
     },
@@ -3054,7 +3054,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "87da1f6a4701acb637f5605245233852aa9a33d635ece993749ab545952cb60e",
       "version": 3
     },
@@ -3080,7 +3080,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "379bc4405b483989921d79d319e8814334c1bdca4742692e5976db9e0840bad8",
       "version": 3
     },
@@ -3106,7 +3106,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "89a83a39af33ea81a4f16a174eb1f66e915da88268121b42bc782fd8439ed7bf",
       "version": 3
     },
@@ -3132,7 +3132,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "a78b6ee8c052008c2c53a4182d502c863885722f203ae2ec79c568b1234ba492",
       "version": 3
     },
@@ -3184,7 +3184,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "e2ff1ee15f31423f61833ab7c84a9fb7dca736791e6484c64dff2a8af26ffc8a",
       "version": 3
     },
@@ -3210,7 +3210,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "34f5766a4583ed7d1e69f04c13e5bbebc6d072cee6218a7f39a2bfef4d94fb0b",
       "version": 3
     },
@@ -3236,7 +3236,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "36b452563a93c8bcdc5431567d76572bdd51187f6c2bd2871076d7af39627e6e",
       "version": 3
     },
@@ -3262,7 +3262,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "9a26936b7edcaf4e14a131327f71c47a455a354bd8e0f50381ab72181ce77d21",
       "version": 3
     },
@@ -3288,7 +3288,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "d967f08d433e070dba23b87525cfbd7d8906b56b003dbf1bce820f967c65cc4a",
       "version": 3
     },
@@ -3418,7 +3418,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "ad715f621884b12ab46cadb81bcb47239be866b4f3a3afda7a6d36fa0795d63b",
       "version": 3
     },
@@ -3444,7 +3444,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "0074981155e8e1af77703dea207d496947f8277b31bc7433a109659c73d2e53d",
       "version": 3
     },
@@ -3470,7 +3470,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "42736a93393a6d5abedbe6139c67b544b91839b2738dedc12f87146a2bd7271d",
       "version": 3
     },
@@ -3496,7 +3496,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "329ae611385e63294a843b17e92c09f1aaf2d08ca536dd56fa6d276d6893e9af",
       "version": 3
     },
@@ -3522,7 +3522,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "914e746e5f99aa1a73cf4e388684c46d81db918842ebc41c94d5f0e6560c74b3",
       "version": 3
     },
@@ -3548,7 +3548,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "a9ee070104ae2402509cb35dcb1227606224562d8ab64e48c9b076b5bb009a8a",
       "version": 3
     },
@@ -3574,7 +3574,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "494411e536491d2293a6e815ac9dcbc43310a00631b556373a2928ef81d8da58",
       "version": 3
     },
@@ -3600,7 +3600,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "a5a78e0846fb3c9d81729fb79c10f0a80085a731f88570294c245a91ff720a08",
       "version": 3
     },
@@ -3626,7 +3626,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "baadd6e30b8eb2b37d59ede6c1444d7ddc8af67256f43e78074afc58df45acc1",
       "version": 3
     },
@@ -3652,7 +3652,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "68489dfd740194c7da323a06b18c059ab18b59ea951328b4d212aa8388f5760e",
       "version": 3
     },
@@ -3678,7 +3678,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "809913fcb19f49d7705bdf08049fdfbd63fb0840386f33f2f04328377f9938d3",
       "version": 3
     },
@@ -3704,7 +3704,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "0dfeb1cbbb68e5741e153676baa6820012a4b553249420049a2dd058501cfe08",
       "version": 3
     },
@@ -3730,7 +3730,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "196b58f1f15457b7ca4ec6e2322a7ca9d0db08c99f66b51857d6c6d538c47865",
       "version": 3
     },
@@ -3756,7 +3756,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "4a54f3e279a394da9fd9cce223d86491746e91084754d5c18c388cb0ae69e721",
       "version": 3
     },
@@ -3782,7 +3782,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "ecc6a438a96636419f604a54365024dcc735f6f2651c62c3e6a467d0a793bc1e",
       "version": 3
     },
@@ -3808,7 +3808,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "09c48d67bc002fad50a60f69b2281684a122c55184fc479d03ccae8104f22463",
       "version": 3
     },
@@ -3834,7 +3834,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "ba9a21fa9573e016a9c95c12865ea702f72e4fc7941ce3b7352b9e459d0e4338",
       "version": 3
     },
@@ -3860,7 +3860,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "2cb617dc5ca410494ef3e20d9757386a3a663c693efe8b7849840659c1551a7b",
       "version": 3
     },
@@ -3886,7 +3886,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "783efb95441a9e41c6f39a6f17c058c263a3a612c196ae538db335a38bb2394a",
       "version": 3
     },
@@ -3912,7 +3912,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-10-16T06:47:59+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "4529d639f26d1bc5e60b04934ef642a1eb5b8b40075834950d0414b517a98b02",
       "version": 3
     },
@@ -3999,7 +3999,7 @@
       "fetched_at": "2026-10-16T12:24:08+00:00",
       "raw_sha256": "df4dac6796b4d56a9c93d039b1f6499846e7550d2618e0b59a873abc3f539b3a",
       "first_seen_at": "2026-10-16T12:24:08+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "701f63a427f346ce89cee88787443bccf49326ea29ec9fbe123b09003eb13b08",
       "version": 1
     },
@@ -5913,7 +5913,7 @@
       "fetched_at": "2026-10-22T22:20:17+00:00",
       "raw_sha256": "04be4962e95aff0d1e747c65e9a140f7c50dbb6db2aeefc9d3855245dd3eafc5",
       "first_seen_at": "2026-10-22T22:20:17+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "492f1aec3ce63da6d9ad806c27a71a289e3f4251446e4a78787ac0390391589a",
       "version": 1
     },
@@ -5940,7 +5940,7 @@
       "fetched_at": "2026-10-23T13:25:50+00:00",
       "raw_sha256": "c908b93d74ad1c2b256b1756774b0a1bb3b75394a253cc7aa0284b23d48ae083",
       "first_seen_at": "2026-10-23T13:25:50+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "c9f5f45a7ba9475f14f846549f0ff09f6184cfeb2b8c7f010049dc85851570e2",
       "version": 1
     },
@@ -6585,7 +6585,7 @@
       "fetched_at": "2026-10-28T16:01:32+00:00",
       "raw_sha256": "ebcdd6385640b97c2ebffc85b537594af55ae9bd745cfe2636d241e7ac05ff15",
       "first_seen_at": "2026-10-28T16:01:32+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "768390c07d059234e8fe4197b9c32c5b60280597a93c11d6c8859b7c11c8875b",
       "version": 1
     },
@@ -6639,7 +6639,7 @@
       "fetched_at": "2026-10-29T14:17:36+00:00",
       "raw_sha256": "258fe63b5f3d367325e69ccb25cc56310085623d4feb2506b858f1ad7b7e6f5a",
       "first_seen_at": "2026-10-29T14:17:36+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "adb72ae76747c866e4f64a5e1a167a8306e5fbbf3c63743b7d8d7bb0fc4259ca",
       "version": 1
     },
@@ -6666,7 +6666,7 @@
       "fetched_at": "2026-10-29T14:17:36+00:00",
       "raw_sha256": "258fe63b5f3d367325e69ccb25cc56310085623d4feb2506b858f1ad7b7e6f5a",
       "first_seen_at": "2026-10-29T14:17:36+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "14a96eb6ce7fb946583ea9f54b89234e4a32e8061d2a20ba80b6645837d0375f",
       "version": 1
     },
@@ -8308,7 +8308,7 @@
       "fetched_at": "2026-11-03T10:51:32+00:00",
       "raw_sha256": "6a53e2c4e513531d46b0e27f353067c6361e9d156798b1b0d5348644fdd347c9",
       "first_seen_at": "2026-11-03T10:51:32+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "bd1d23269ae6254648a43a55953381ea49c450b53846ce93782b62f26ec7830d",
       "version": 1
     },
@@ -8740,7 +8740,7 @@
       "fetched_at": "2026-11-04T21:52:12+00:00",
       "raw_sha256": "3edcc64c57c21fdd5b7ec9d969b0598d5e78f3142ee1eb6057e51ab4caa16450",
       "first_seen_at": "2026-11-04T21:52:12+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "5268ac38a53168d82f871811b8d3f731f24b55cfba2a404acffc5f6bb1982ae6",
       "version": 1
     },
@@ -8821,7 +8821,7 @@
       "fetched_at": "2026-11-05T18:44:50+00:00",
       "raw_sha256": "a40f52ca3ae219f612aa048fc0d2d66346c37570c901a2658187b67d78297ce7",
       "first_seen_at": "2026-11-05T18:44:50+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "b1ef6837560286ed04854804410346e6032cabf6084418b4fa6936adaa436b71",
       "version": 1
     },
@@ -9331,7 +9331,7 @@
       "fetched_at": "2026-11-10T17:49:50+00:00",
       "raw_sha256": "65b1b650bd45865bbab739c986f20ce5ebbf7bbeb6a995cbe976071c4ac45991",
       "first_seen_at": "2026-11-10T17:49:50+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "b4383129c75cc1bb65ff25a0e8ecb3d7dbbb174333b3051bc68d06e80cfdea68",
       "version": 1
     },
@@ -9492,7 +9492,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "5cc7df9d57fbbe71510a7a1c8e684602c25d4ef7bc883dcbc399de2fe01ed42d",
       "version": 3
     },
@@ -9518,7 +9518,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "e80444f2e533b9b5d70a6a4c2ed643c4fe323ac2bb228e082e36a54cdcabec68",
       "version": 3
     },
@@ -9544,7 +9544,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "1c53d555a410bfd436a256b99e7056d8312ccec80840110f52c0a36fbf63a565",
       "version": 3
     },
@@ -9570,7 +9570,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "24d6941b2bd1e2cc47c88122c256d76aec3e7ecb745729933373341c6084a255",
       "version": 3
     },
@@ -9596,7 +9596,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "f1165c6a07c8bf099cfa9313701a807e2b4adc7c45b10b57e60619d9abdd2fbe",
       "version": 2
     },
@@ -9622,7 +9622,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "5e570caee55143b65cf5a77ac85ae7eea3ece40084e8ca8c071dd85fb20dcbe2",
       "version": 2
     },
@@ -9648,7 +9648,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "25c33f3359974d3768a75b9a81be0cb7f34b84b68021f60d9f1b4a62ade232a8",
       "version": 2
     },
@@ -9674,7 +9674,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "f91a9da23fe846e41e41e25ff38191cf10ad3858bb05c4f2f2ef8fc3c0f84fc4",
       "version": 2
     },
@@ -9700,7 +9700,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "2a517a6e8f236149a236c8e4c3c3d59cad6c5807678eb7556e2a9458612b3c28",
       "version": 2
     },
@@ -9726,7 +9726,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "4d20131af0e8249e415ba115e5795b7b57889ffce7ee868bd0be402623636d36",
       "version": 2
     },
@@ -9752,7 +9752,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "42108a6c6f8b9d58f3f4ecf718950951df1053355754fafb4cf97766bf5330f4",
       "version": 2
     },
@@ -9778,7 +9778,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "152e7e11654f69b1cf4787054ec55511ce2184168c74a89d86bbc716ceed1dc6",
       "version": 2
     },
@@ -9804,7 +9804,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "4f5be49534b848379c96b59c118d1da355d71e857d00ed81f88e11f02b011dd5",
       "version": 2
     },
@@ -9830,7 +9830,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "2a956966cfab7f2dd43142c9be3f73fd941a8749997adfec7e08c67cc94a4419",
       "version": 2
     },
@@ -9856,7 +9856,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "4151cc2f6172981b1c9a6742717d82fdaa172399da3154b917c94097e65f0ee6",
       "version": 2
     },
@@ -9882,7 +9882,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "5bfc8357c194629f4ad23ffa79830a45d22c942c0d5658e76c24f3eb5ad4300b",
       "version": 2
     },
@@ -9908,7 +9908,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "07ba91c8b7d351df4ef123ea3d128366a9242c23c44285188ac177d22625ebbb",
       "version": 2
     },
@@ -9934,7 +9934,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "64867910987ba65834f92d5e8178e16986876726cd46de3c643fb638617029c1",
       "version": 2
     },
@@ -9960,7 +9960,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "dc5a1eadacdfb7a608e6ae9c41d87f04ee557e3cee3356ef0db581d2732006cc",
       "version": 2
     },
@@ -9986,7 +9986,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "618655f153c7af9bb64558f097566e1a64a47aff40ab676f0c710c5138103f8d",
       "version": 2
     },
@@ -10012,7 +10012,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "e4b25045ae41a488d27bb479706256032251b38faa0bba00747814a4db66f000",
       "version": 2
     },
@@ -10038,7 +10038,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "f94b498ec39d1cf70239f67dd05c8bfd1cde18d13225a334201909df8bc735a5",
       "version": 2
     },
@@ -10064,7 +10064,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "a621e086996c7a10bf8eda093e2848d204916dd4446d00ad02e947efc36217e7",
       "version": 2
     },
@@ -10090,7 +10090,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "155423f24d1f28031f073e5de6f601d63cc9d94daf64fd2547f5abdd77482859",
       "version": 2
     },
@@ -10116,7 +10116,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "1b0b8999d9f30a983e7f23946d8671bc63fed92f12b19cbd3444c77c36384ff7",
       "version": 2
     },
@@ -10142,7 +10142,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "105fea4fd93cfe3c8cb565aa7cb6e2e9ea7ce9753ad2acd64d0430838187884e",
       "version": 2
     },
@@ -10168,7 +10168,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "9552f5dc44a43858f5e65cec9e6277f1c8f653988e9f36742604320730663e61",
       "version": 2
     },
@@ -10194,7 +10194,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "65db223978759e67e0ba48be36d8ad11291424bb7f29fd2942031f4b96d00cc3",
       "version": 2
     },
@@ -10220,7 +10220,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "1f030b5fba495ce35443c68f8af32cfa1b3454dba29bbf83fe31f8a530d7e0a5",
       "version": 2
     },
@@ -10246,7 +10246,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "63c4293fe17c07597dc8e1042104b8b4e0249b11d241edc8b3901c93baeb5717",
       "version": 2
     },
@@ -10272,7 +10272,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "826228eb371fa69bef496fa3394246f7b4ee503a6249866d39c90612a99ef2fb",
       "version": 2
     },
@@ -10298,7 +10298,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "8ea76bde701ef44a9d2349c46382f7ef9c6e1ed5a694d9c905f3d2c183599cda",
       "version": 2
     },
@@ -10324,7 +10324,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "55b68b4cf173ae5245014e43c577988213988cd271cdd484a69913b1c2d25af3",
       "version": 2
     },
@@ -10350,7 +10350,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "dbec2e7d8ef41b687da01b9b54aa837cf41c500e27c9752dbfb6a7bb82eb5922",
       "version": 2
     },
@@ -10376,7 +10376,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "acfc6bd23fe41e1d78ca960b28a6b9c296614e07d65ce1464df7ae469e440113",
       "version": 2
     },
@@ -10402,7 +10402,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "a9776837b34f1255698eab3cf4bb6e0753c8d15d792f45af9dca5d508c1fab53",
       "version": 2
     },
@@ -10428,7 +10428,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "47fb112b4552cce7e0c11ea819075fa0778e08ba03ed97d69cd72ebd4e81e696",
       "version": 2
     },
@@ -10454,7 +10454,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "18bc3fcc32082a2c1ba8115621c4a9c5cfbec9422a15e4da710d9f84e9b0a501",
       "version": 2
     },
@@ -10480,7 +10480,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "b64fe8633beb53d0aee7bc09225eb278d27562d638d130a4dfb14f4324306447",
       "version": 2
     },
@@ -10506,7 +10506,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "aff03c3532a27645cba155d7664c4cbd96bb08f7093e76e723064d0fbb7668d7",
       "first_seen_at": "2026-11-12T18:54:49+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "c8bd49cf66f0b09e537cceaf33705fec574c6c7127430fbe304bbd7d81dfd903",
       "version": 2
     },
@@ -10560,7 +10560,7 @@
       "fetched_at": "2026-11-13T16:21:33+00:00",
       "raw_sha256": "8d950d5f5349e767051c2176f748c5b691f5dd73f47a0c604196c6318ca4ea13",
       "first_seen_at": "2026-11-13T16:21:33+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "44a9bfe683ea316c617f190349ee0e21d1f09d158cd752a6c2d2bace0b89fa95",
       "version": 1
     },
@@ -11703,7 +11703,7 @@
       "fetched_at": "2026-11-19T13:03:38+00:00",
       "raw_sha256": "70b89f91376c7b3fee5ec00a8d3d3ab64b8b5784f4e16b262c3044355ff29dc2",
       "first_seen_at": "2026-11-19T13:03:38+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "6f72fd0553c07f8f6155484e2f66ffb4ff1f2452dbd40b4d6fc560b5a3711672",
       "version": 1
     },
@@ -11730,7 +11730,7 @@
       "fetched_at": "2026-11-19T13:03:38+00:00",
       "raw_sha256": "70b89f91376c7b3fee5ec00a8d3d3ab64b8b5784f4e16b262c3044355ff29dc2",
       "first_seen_at": "2026-11-19T13:03:38+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "73ea21481e34b91c44108f82e432dc86e4521e55ac3d3cb15bbe08458df46fd0",
       "version": 1
     },
@@ -12267,7 +12267,7 @@
       "fetched_at": "2026-11-23T21:21:52+00:00",
       "raw_sha256": "49a0d04a0d7be4e1d3ac6d50d8afed14b278e728a7a2369e4d7a3c00f546ed94",
       "first_seen_at": "2026-11-23T21:21:52+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "56dc65bdb8f38578ac8ac9e25f9751966dd302d5656b9fae5f3a0990b9750e49",
       "version": 1
     },
@@ -12348,7 +12348,7 @@
       "fetched_at": "2026-11-24T17:42:44+00:00",
       "raw_sha256": "0edd6f395108f8815fc0c66de32fbe540a01d6cf19cf98f8ad90ad66bacee586",
       "first_seen_at": "2026-11-24T17:42:44+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "2872201eacc7a4961a5077a552864f7c44976e68bc9556d3b20c7f0b09acf517",
       "version": 1
     },
@@ -12429,7 +12429,7 @@
       "fetched_at": "2026-11-25T12:52:27+00:00",
       "raw_sha256": "5a867b66372e0375ead386006c5611376732d874f7873eb597a3b0289f6ae77a",
       "first_seen_at": "2026-11-25T12:52:27+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "b529ee6624b0c79cec4c38e1e35e9762d608abc9f160357f004566cb740a42d5",
       "version": 1
     },
@@ -12564,7 +12564,7 @@
       "fetched_at": "2026-11-26T15:13:38+00:00",
       "raw_sha256": "391cf45662dbcfa0c1f6f1871d5f580446048bae8863e223eefe56565e1fc74f",
       "first_seen_at": "2026-11-26T15:13:38+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "e4e4f7e074f994020913185ab86deb55872bac805b45436680aece74cc7cba44",
       "version": 1
     },
@@ -12591,7 +12591,7 @@
       "fetched_at": "2026-11-30T22:31:41+00:00",
       "raw_sha256": "37eff09dc77f8df812d1165a912f933e35c5b40ff16a348c2d6417b679e44cf0",
       "first_seen_at": "2026-11-26T15:13:38+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "470145f38c70080d21677d345a429706e61d6ce2de9c2c95dc1b39d8134a1f5d",
       "version": 2
     },
@@ -12618,7 +12618,7 @@
       "fetched_at": "2026-11-26T15:13:38+00:00",
       "raw_sha256": "391cf45662dbcfa0c1f6f1871d5f580446048bae8863e223eefe56565e1fc74f",
       "first_seen_at": "2026-11-26T15:13:38+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "907d2af76c1b289c0c02a1768da769637f9000e9d1856af9b8db1c1b6f447acf",
       "version": 1
     },
@@ -12753,7 +12753,7 @@
       "fetched_at": "2026-11-30T22:31:41+00:00",
       "raw_sha256": "37eff09dc77f8df812d1165a912f933e35c5b40ff16a348c2d6417b679e44cf0",
       "first_seen_at": "2026-11-30T22:31:41+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "a507f625dcdba99209da3bf04064ecaee0fbb03676edef77623fae28fc272d35",
       "version": 1
     },
@@ -13128,7 +13128,7 @@
       "fetched_at": "2026-11-30T22:31:41+00:00",
       "raw_sha256": "a62957e3a98ba2444738ceaa8c2264a5926295d6fc520239f7db0a4b509d8e8d",
       "first_seen_at": "2026-11-30T22:31:41+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "ed2c2c0577dc899c94cd04a694cc9aef989c4ee0265fb334b5aaf3ee10fbbf34",
       "version": 1
     },
@@ -13155,7 +13155,7 @@
       "fetched_at": "2026-11-30T22:31:41+00:00",
       "raw_sha256": "a62957e3a98ba2444738ceaa8c2264a5926295d6fc520239f7db0a4b509d8e8d",
       "first_seen_at": "2026-11-30T22:31:41+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "b296bdb03cb832244eebd764ac62c7592c4e7c8f60fe80eac7de757960b4efdc",
       "version": 1
     },
@@ -13182,7 +13182,7 @@
       "fetched_at": "2026-12-01T11:47:38+00:00",
       "raw_sha256": "4b4497b5958fc253eaeb8d3f9dee4fc2fdcb507c072d147bc5ed9705c8923b95",
       "first_seen_at": "2026-12-01T11:47:38+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "945f7536fed9cc56908e292429fbc4179a3a2ba63dfce7c3c7c3349e0e35d9be",
       "version": 1
     },
@@ -13209,7 +13209,7 @@
       "fetched_at": "2026-12-02T10:50:19+00:00",
       "raw_sha256": "eddd3cd3dd4cec5bfa78b982995580e9bf996ac47e901d70c0cdf1c869a69f00",
       "first_seen_at": "2026-12-02T10:50:19+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "c93bb7271cd737b0ebf588eac78a31cebb0d884eab4f4ce27953ece64c2d4141",
       "version": 1
     },
@@ -13236,7 +13236,7 @@
       "fetched_at": "2026-12-02T10:50:19+00:00",
       "raw_sha256": "5badcb4a53a159cb08fa29d2c541ecfecef13ea55d83a86ef5eeee2e575a26f0",
       "first_seen_at": "2026-12-02T10:50:19+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "f69bf40f8321da5beea600683024baf63fd6ba4ed4d22af6f289c10d823da90f",
       "version": 1
     },
@@ -13263,7 +13263,7 @@
       "fetched_at": "2026-12-02T10:50:19+00:00",
       "raw_sha256": "5badcb4a53a159cb08fa29d2c541ecfecef13ea55d83a86ef5eeee2e575a26f0",
       "first_seen_at": "2026-12-02T10:50:19+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "555150438432cc1201cbdaaaf209edf90debe385753c19da4135e64517677f41",
       "version": 1
     },
@@ -14341,7 +14341,7 @@
       "fetched_at": "2026-12-03T13:22:40+00:00",
       "raw_sha256": "c6a4f4030b4701e5e935969c410f3594288fd8fa58abf84742d104cb6213bd8c",
       "first_seen_at": "2026-12-03T13:22:40+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "d4296f2df316cf7c7cda06fa1cd722c8079c96dc318c2a0e1cfe6d248f90ecf3",
       "version": 1
     },
@@ -14368,7 +14368,7 @@
       "fetched_at": "2026-12-03T13:22:40+00:00",
       "raw_sha256": "c6a4f4030b4701e5e935969c410f3594288fd8fa58abf84742d104cb6213bd8c",
       "first_seen_at": "2026-12-03T13:22:40+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "3beeb8930f3efb6e5cb6fc6ecd43f5402225f1c030928f08860dfb87ab05f1b6",
       "version": 1
     },
@@ -14395,7 +14395,7 @@
       "fetched_at": "2026-12-03T13:22:40+00:00",
       "raw_sha256": "c6a4f4030b4701e5e935969c410f3594288fd8fa58abf84742d104cb6213bd8c",
       "first_seen_at": "2026-12-03T13:22:40+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "efc3f66f94b38016f0621a98d255637c51fd09e2cf4d5fab569cb3579e134cd3",
       "version": 1
     },
@@ -14422,7 +14422,7 @@
       "fetched_at": "2026-12-04T08:35:56+00:00",
       "raw_sha256": "555b9d81f7699c76f0b500f870e1b9d0c4fc7c45d0bd5462c753a371fc7fb0bc",
       "first_seen_at": "2026-12-04T08:35:56+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "67ad875388e7440e4c22308e4a725a4622770038a8339d6766bb4e2d76434a58",
       "version": 1
     },
@@ -14449,7 +14449,7 @@
       "fetched_at": "2026-12-04T17:56:25+00:00",
       "raw_sha256": "29e94622ee24ceece42a21a6ec1430ab1888f4c15b6bd3a9bdbf0537dee73459",
       "first_seen_at": "2026-12-04T17:56:25+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "cc828d252370cb9b70dc21b9aafce13bfa5e9fc0503c4b25174bfea223dca743",
       "version": 1
     },
@@ -14476,7 +14476,7 @@
       "fetched_at": "2026-12-04T17:56:25+00:00",
       "raw_sha256": "fb53877087db065a7aff4098bb55e7c2073599bde6a58013c1de699f39870a1a",
       "first_seen_at": "2026-12-04T17:56:25+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "46fa50fc4d59faf9d99fbea795f1c116741a05b7d2abe7671f12e6d911fdfc3c",
       "version": 1
     },
@@ -14878,7 +14878,7 @@
       "fetched_at": "2026-12-07T21:51:48+00:00",
       "raw_sha256": "b48dea98f1169a9bc85d86dd1e8c978b8e194e5d4a1eb5ab46f8ec849203ebf8",
       "first_seen_at": "2026-12-07T21:51:48+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "2714d684fa26c00de0d6803081f9d3f84222a3901c90f48c2d05bd6f91aab150",
       "version": 1
     },
@@ -14905,7 +14905,7 @@
       "fetched_at": "2026-12-08T07:40:54+00:00",
       "raw_sha256": "1e75047d1dcb3e340475812073942f3ba8fbeaacf180de509775f0adfbde5bce",
       "first_seen_at": "2026-12-08T07:40:54+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "3dea84770b7c9141798421ebb8310e6f0a22674042d6382d72f8b2a58318e4d9",
       "version": 1
     },
@@ -14986,7 +14986,7 @@
       "fetched_at": "2026-12-09T20:55:05+00:00",
       "raw_sha256": "e9b83121f492053eac5b80f78199d5079a0c53795c62e16285fa9bee8cd811b5",
       "first_seen_at": "2026-12-09T20:55:05+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "071f4d981ba4ceffb47173da997a536b86844b17adf45863f962b3978c96f844",
       "version": 1
     },
@@ -15013,7 +15013,7 @@
       "fetched_at": "2026-12-09T20:55:05+00:00",
       "raw_sha256": "f35e08264abd66dcc826931965691513758e0564a03ab2f2f8ff704f382cb8c3",
       "first_seen_at": "2026-12-09T20:55:05+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "d47906131cc1ef079b189435f3e64d9c28e227858c1be6417f8e69afae3b9397",
       "version": 1
     },
@@ -15094,7 +15094,7 @@
       "fetched_at": "2026-12-10T09:34:16+00:00",
       "raw_sha256": "3cd7cb74df3c57a18679efb07a3a95e735fce9093373308f1c53036e162099da",
       "first_seen_at": "2026-12-10T09:34:16+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "81c7f3ed4070e9c4b12c70ffb93495408a5db41876b9e99d4ce037af676f18a2",
       "version": 1
     },
@@ -15154,7 +15154,7 @@
       "fetched_at": "2026-12-11T03:25:12+00:00",
       "raw_sha256": "c831c8a061839f609b571c688cbd267491a23b4f3b5e30a3ad16f4e9abd1353d",
       "first_seen_at": "2026-12-11T03:25:12+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "21c9fa9ee0a65f9c5cf3ccff8421b4610ada587611a0d18951e9b5d1e82a2167",
       "version": 1
     },
@@ -15208,7 +15208,7 @@
       "fetched_at": "2026-12-11T20:51:05+00:00",
       "raw_sha256": "baf3426a8689130a0ea9c5e33cccc32fde0f378a541b0504dbab9b487f04f880",
       "first_seen_at": "2026-12-11T20:51:05+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "914ee68b1e967c538fc163415a8ef678943bf003b12855dbaabcf5f047bef243",
       "version": 1
     },
@@ -15610,7 +15610,7 @@
       "fetched_at": "2026-12-15T05:04:33+00:00",
       "raw_sha256": "57396e90c034c1c2e85d5a397fa5305f69b2aaeeb97a27f4b068506da290e798",
       "first_seen_at": "2026-12-15T05:04:33+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "7dda17fdf6e4eece03211c0c94bc0f65b445638a44fae040af175ee29265df8e",
       "version": 1
     },
@@ -15637,7 +15637,7 @@
       "fetched_at": "2026-12-15T05:04:33+00:00",
       "raw_sha256": "57396e90c034c1c2e85d5a397fa5305f69b2aaeeb97a27f4b068506da290e798",
       "first_seen_at": "2026-12-15T05:04:33+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "334314cfc81fbc1f31f435c6d4020496b7e4521a79c0cf92cd7e56e6a10a891f",
       "version": 1
     },
@@ -15670,7 +15670,7 @@
       "fetched_at": "2026-12-16T01:09:48+00:00",
       "raw_sha256": "03d509490c12dc963e92d856e2c513e60f323a49360e79edca4271a1970f026f",
       "first_seen_at": "2026-12-16T01:09:48+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "0adc8777dd143537c3e518e9d55ee71e7826438f1347807bb358e5fc8eb4512a",
       "version": 1
     },
@@ -15697,8 +15697,383 @@
       "fetched_at": "2026-12-16T12:22:09+00:00",
       "raw_sha256": "97d446f2b602ddbacce51f1423a3d2c86e881a7c8598680c04e0b7bdb7ed8c79",
       "first_seen_at": "2026-12-16T12:22:09+00:00",
-      "last_seen_at": "2026-12-16T12:22:09+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
       "semantic_hash": "11f1883088a838c52c173d96ec50e0a3c1114ea17038a8a57610665b4bd5d796",
+      "version": 1
+    },
+    "74f5a674716c21cc78ae2187": {
+      "id": "74f5a674716c21cc78ae2187",
+      "kind": "news",
+      "source": "boe",
+      "publisher": "BoE",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+      "observed_at": "2026-12-16T14:30:00+00:00",
+      "published_at": "2026-12-16T14:30:00+00:00",
+      "date_precision": "second",
+      "payload": {
+        "title": "Index-linked Treasury Stock",
+        "currencies": [
+          "GBP"
+        ],
+        "updated_at": null,
+        "direction": null,
+        "role": "official_release",
+        "importance": "未分類"
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-16T21:42:47+00:00",
+      "raw_sha256": "87f5904a075a22089d289ac3ffb942bc8b161ea0454f42cdeaa2478fe9f4b68a",
+      "first_seen_at": "2026-12-16T21:42:47+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
+      "semantic_hash": "800a900c3c7d39b0dba966c0b40ab6c805dc9ba764d7da0a2ccb36e42d6ccfaf",
+      "version": 1
+    },
+    "037ce627209a40cc7cde5b0d": {
+      "id": "037ce627209a40cc7cde5b0d",
+      "kind": "positioning",
+      "source": "cftc",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
+      "observed_at": "2026-12-14",
+      "published_at": null,
+      "date_precision": "day",
+      "payload": {
+        "pair": "GBP/USD",
+        "market_code": "096742",
+        "report_type": "TFF_COMBINED",
+        "open_interest": 378769,
+        "groups": {
+          "dealer": {
+            "long": 137724,
+            "short": 59534,
+            "spreading": 74457
+          },
+          "asset": {
+            "long": 59776,
+            "short": 99983,
+            "spreading": 7807
+          },
+          "leveraged": {
+            "long": 52464,
+            "short": 68215,
+            "spreading": 22039
+          },
+          "other": {
+            "long": 27,
+            "short": 5596,
+            "spreading": 313
+          },
+          "nonreportable": {
+            "long": 24162,
+            "short": 40825,
+            "spreading": 0
+          }
+        },
+        "orientation_sign": 1,
+        "asset_net_oi_pct": -10.615177060424692,
+        "leveraged_net_oi_pct": -4.158471258207509,
+        "direct_cross_contract": false,
+        "probability": null,
+        "change_from": "2026-12-08",
+        "asset_net_change_contracts": 17697,
+        "leveraged_net_change_contracts": -14813
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-16T21:42:47+00:00",
+      "raw_sha256": "cb7a87870d4c346adf7c632c5283d84887ce8d6c3ebd33c2c6f6e255b475c50b",
+      "first_seen_at": "2026-12-16T21:42:47+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
+      "semantic_hash": "cefb7cd9ba4fd0df3fd07945398a799ef039c6420c63a642ee67b329c00f1b0c",
+      "version": 1
+    },
+    "a9f607c0217828aa8487723b": {
+      "id": "a9f607c0217828aa8487723b",
+      "kind": "positioning",
+      "source": "cftc",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
+      "observed_at": "2026-12-14",
+      "published_at": null,
+      "date_precision": "day",
+      "payload": {
+        "pair": "USD/JPY",
+        "market_code": "097741",
+        "report_type": "TFF_COMBINED",
+        "open_interest": 504706,
+        "groups": {
+          "dealer": {
+            "long": 125029,
+            "short": 108799,
+            "spreading": 82122
+          },
+          "asset": {
+            "long": 71121,
+            "short": 105950,
+            "spreading": 19880
+          },
+          "leveraged": {
+            "long": 80723,
+            "short": 109344,
+            "spreading": 32848
+          },
+          "other": {
+            "long": 57013,
+            "short": 1654,
+            "spreading": 366
+          },
+          "nonreportable": {
+            "long": 35604,
+            "short": 43743,
+            "spreading": 0
+          }
+        },
+        "orientation_sign": -1,
+        "asset_net_oi_pct": 6.900849207261257,
+        "leveraged_net_oi_pct": 5.6708261839566,
+        "direct_cross_contract": false,
+        "probability": null,
+        "change_from": "2026-12-08",
+        "asset_net_change_contracts": 7027,
+        "leveraged_net_change_contracts": 22512
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-16T21:42:47+00:00",
+      "raw_sha256": "cb7a87870d4c346adf7c632c5283d84887ce8d6c3ebd33c2c6f6e255b475c50b",
+      "first_seen_at": "2026-12-16T21:42:47+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
+      "semantic_hash": "cc94e8393b9385225a7d11d6607a6f1c70717a09039f3e8469491c8ed52342eb",
+      "version": 1
+    },
+    "f5add941c962f4c31f934782": {
+      "id": "f5add941c962f4c31f934782",
+      "kind": "positioning",
+      "source": "cftc",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
+      "observed_at": "2026-12-14",
+      "published_at": null,
+      "date_precision": "day",
+      "payload": {
+        "pair": "EUR/USD",
+        "market_code": "099741",
+        "report_type": "TFF_COMBINED",
+        "open_interest": 1162969,
+        "groups": {
+          "dealer": {
+            "long": 56873,
+            "short": 246239,
+            "spreading": 212693
+          },
+          "asset": {
+            "long": 517234,
+            "short": 241565,
+            "spreading": 40500
+          },
+          "leveraged": {
+            "long": 78466,
+            "short": 191086,
+            "spreading": 139387
+          },
+          "other": {
+            "long": 19953,
+            "short": 28114,
+            "spreading": 4637
+          },
+          "nonreportable": {
+            "long": 93226,
+            "short": 58747,
+            "spreading": 0
+          }
+        },
+        "orientation_sign": 1,
+        "asset_net_oi_pct": 23.70389924408991,
+        "leveraged_net_oi_pct": -9.683835080728722,
+        "direct_cross_contract": false,
+        "probability": null,
+        "change_from": "2026-12-08",
+        "asset_net_change_contracts": 5491,
+        "leveraged_net_change_contracts": 5170
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-16T21:42:47+00:00",
+      "raw_sha256": "cb7a87870d4c346adf7c632c5283d84887ce8d6c3ebd33c2c6f6e255b475c50b",
+      "first_seen_at": "2026-12-16T21:42:47+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
+      "semantic_hash": "98cc6c0cd8118afc6bd832e95ed53e4c20cec51f41549a5fc7270004b61a66d2",
+      "version": 1
+    },
+    "bdc8cf3ebbb136d4dba2cda6": {
+      "id": "bdc8cf3ebbb136d4dba2cda6",
+      "kind": "positioning",
+      "source": "cftc",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
+      "observed_at": "2026-12-14",
+      "published_at": null,
+      "date_precision": "day",
+      "payload": {
+        "pair": "EUR/GBP",
+        "market_code": "299741",
+        "report_type": "TFF_COMBINED",
+        "open_interest": 53725,
+        "groups": {
+          "dealer": {
+            "long": 1358,
+            "short": 25027,
+            "spreading": 550
+          },
+          "asset": {
+            "long": 24004,
+            "short": 8299,
+            "spreading": 919
+          },
+          "leveraged": {
+            "long": 4921,
+            "short": 3667,
+            "spreading": 9174
+          },
+          "other": {
+            "long": 0,
+            "short": 0,
+            "spreading": 0
+          },
+          "nonreportable": {
+            "long": 12799,
+            "short": 6089,
+            "spreading": 0
+          }
+        },
+        "orientation_sign": 1,
+        "asset_net_oi_pct": 29.232201023731967,
+        "leveraged_net_oi_pct": 2.3341088878548164,
+        "direct_cross_contract": true,
+        "probability": null,
+        "change_from": "2026-12-08",
+        "asset_net_change_contracts": 984,
+        "leveraged_net_change_contracts": -8
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-16T21:42:47+00:00",
+      "raw_sha256": "cb7a87870d4c346adf7c632c5283d84887ce8d6c3ebd33c2c6f6e255b475c50b",
+      "first_seen_at": "2026-12-16T21:42:47+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
+      "semantic_hash": "1b94dc8b52b2d866fb7dd14212e7abfb53970e38784a0b9acf8e5b37a5d74cd5",
+      "version": 1
+    },
+    "65f59270d23690442c427132": {
+      "id": "65f59270d23690442c427132",
+      "kind": "positioning",
+      "source": "cftc",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
+      "observed_at": "2026-12-14",
+      "published_at": null,
+      "date_precision": "day",
+      "payload": {
+        "pair": "EUR/JPY",
+        "market_code": "399741",
+        "report_type": "TFF_COMBINED",
+        "open_interest": 30292,
+        "groups": {
+          "dealer": {
+            "long": 4823,
+            "short": 1514,
+            "spreading": 358
+          },
+          "asset": {
+            "long": 6211,
+            "short": 10985,
+            "spreading": 905
+          },
+          "leveraged": {
+            "long": 694,
+            "short": 586,
+            "spreading": 9137
+          },
+          "other": {
+            "long": 0,
+            "short": 0,
+            "spreading": 0
+          },
+          "nonreportable": {
+            "long": 8164,
+            "short": 6807,
+            "spreading": 0
+          }
+        },
+        "orientation_sign": 1,
+        "asset_net_oi_pct": -15.759936616928561,
+        "leveraged_net_oi_pct": 0.3565297768387693,
+        "direct_cross_contract": true,
+        "probability": null,
+        "change_from": "2026-12-08",
+        "asset_net_change_contracts": -523,
+        "leveraged_net_change_contracts": 19
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-16T21:42:47+00:00",
+      "raw_sha256": "cb7a87870d4c346adf7c632c5283d84887ce8d6c3ebd33c2c6f6e255b475c50b",
+      "first_seen_at": "2026-12-16T21:42:47+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
+      "semantic_hash": "6dadefa175fb86b6911208f0e51e02149d72e869d8ef7cbc35d0a817fe56798c",
+      "version": 1
+    },
+    "3ef3800cd9b55d4560353c80": {
+      "id": "3ef3800cd9b55d4560353c80",
+      "kind": "positioning",
+      "source": "cftc",
+      "publisher": "CFTC",
+      "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
+      "observed_at": "2026-12-14",
+      "published_at": null,
+      "date_precision": "day",
+      "payload": {
+        "pair": "AUD/USD",
+        "market_code": "232741",
+        "report_type": "TFF_COMBINED",
+        "open_interest": 510473,
+        "groups": {
+          "dealer": {
+            "long": 215679,
+            "short": 153817,
+            "spreading": 122182
+          },
+          "asset": {
+            "long": 60901,
+            "short": 126510,
+            "spreading": 4477
+          },
+          "leveraged": {
+            "long": 49868,
+            "short": 46286,
+            "spreading": 26585
+          },
+          "other": {
+            "long": 4781,
+            "short": 1836,
+            "spreading": 36
+          },
+          "nonreportable": {
+            "long": 25965,
+            "short": 28744,
+            "spreading": 0
+          }
+        },
+        "orientation_sign": 1,
+        "asset_net_oi_pct": -12.852589657043566,
+        "leveraged_net_oi_pct": 0.7017021468324476,
+        "direct_cross_contract": false,
+        "probability": null,
+        "change_from": "2026-12-08",
+        "asset_net_change_contracts": 4372,
+        "leveraged_net_change_contracts": 5570
+      },
+      "provenance": "https_validated",
+      "fetched_at": "2026-12-16T21:42:47+00:00",
+      "raw_sha256": "cb7a87870d4c346adf7c632c5283d84887ce8d6c3ebd33c2c6f6e255b475c50b",
+      "first_seen_at": "2026-12-16T21:42:47+00:00",
+      "last_seen_at": "2026-12-16T21:42:47+00:00",
+      "semantic_hash": "b56225110a0490e20a7797313573b36cbe255e4a66e57da89e3842aff827704b",
       "version": 1
     }
   },
@@ -15706,62 +16081,62 @@
     "bls": {
       "name": "BLS・公表資料",
       "url": "https://www.bls.gov/feed/bls_latest.rss",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
-      "status": "not_modified",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
+      "status": "validated_fresh",
       "error": null,
-      "http_status": 304,
+      "http_status": 200,
       "next_retry_at": null,
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
-      "revisions": 0,
-      "record_count": 0,
-      "last_transport_success_at": "2026-12-16T12:22:09+00:00",
+      "revisions": 1,
+      "record_count": 1,
+      "last_transport_success_at": "2026-12-16T21:42:47+00:00",
       "consecutive_failures": 0,
-      "sha256": "498e7ba63371c82eaecd65b4d148d361280964bbcec179444c31cf1a1df45f4e",
-      "etag": "\"09aa2c8988cdd1:0\"",
-      "last_modified": "Tue, 15 Dec 2026 13:32:52 GMT",
-      "newest_observation": "2026-12-15T13:32:47+00:00",
-      "last_validated_at": "2026-12-16T01:09:48+00:00",
-      "last_content_change_at": "2026-12-16T01:09:48+00:00",
+      "sha256": "7ef941eeed25a9692425bce2cb58f314c413e2bd58af5da7b748fb2d0bb99bc9",
+      "etag": "\"0a840326e8ddd1:0\"",
+      "last_modified": "Wed, 16 Dec 2026 15:00:32 GMT",
+      "newest_observation": "2026-12-16T15:00:25+00:00",
+      "last_validated_at": "2026-12-16T21:42:47+00:00",
+      "last_content_change_at": "2026-12-16T21:42:47+00:00",
       "fresh_records": 1,
       "document_url": "https://www.bls.gov/feed/bls_latest.rss"
     },
     "boe": {
       "name": "BoE・公表資料",
       "url": "https://www.bankofengland.co.uk/rss/news",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "validated_fresh",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 1,
       "revisions": 0,
       "record_count": 50,
-      "last_transport_success_at": "2026-12-16T12:22:09+00:00",
+      "last_transport_success_at": "2026-12-16T21:42:47+00:00",
       "consecutive_failures": 0,
-      "sha256": "97d446f2b602ddbacce51f1423a3d2c86e881a7c8598680c04e0b7bdb7ed8c79",
+      "sha256": "87f5904a075a22089d289ac3ffb942bc8b161ea0454f42cdeaa2478fe9f4b68a",
       "etag": null,
       "last_modified": null,
-      "newest_observation": "2026-12-16T10:00:00+00:00",
-      "last_validated_at": "2026-12-16T12:22:09+00:00",
-      "last_content_change_at": "2026-12-16T12:22:09+00:00",
-      "fresh_records": 1,
+      "newest_observation": "2026-12-16T14:30:00+00:00",
+      "last_validated_at": "2026-12-16T21:42:47+00:00",
+      "last_content_change_at": "2026-12-16T21:42:47+00:00",
+      "fresh_records": 2,
       "document_url": "https://www.bankofengland.co.uk/rss/news"
     },
     "boj": {
       "name": "日銀・公表資料",
       "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "empty_valid_response",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
-      "last_transport_success_at": "2026-12-16T12:22:09+00:00",
+      "last_transport_success_at": "2026-12-16T21:42:47+00:00",
       "consecutive_failures": 0,
       "sha256": "e5c90b669818d5232f0cd031b0a01e1e0a0d4d723c20c2170fedb77ad6371651",
       "etag": null,
@@ -15775,45 +16150,45 @@
     "cftc": {
       "name": "CFTC・6市場の区分別保有",
       "url": "https://www.cftc.gov/dea/options/financial_lof.htm",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
-      "status": "not_modified",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
+      "status": "validated_fresh",
       "error": null,
-      "http_status": 304,
+      "http_status": 200,
       "next_retry_at": null,
-      "attempts": 211,
-      "new_records": 0,
+      "attempts": 212,
+      "new_records": 6,
       "revisions": 0,
-      "record_count": 0,
+      "record_count": 6,
       "consecutive_failures": 0,
-      "last_transport_success_at": "2026-12-16T12:22:09+00:00",
-      "sha256": "3d5642ba4419a02a26d3fc11edf9ae4f3f060060a31451299ef520869590c862",
+      "last_transport_success_at": "2026-12-16T21:42:47+00:00",
+      "sha256": "cb7a87870d4c346adf7c632c5283d84887ce8d6c3ebd33c2c6f6e255b475c50b",
       "etag": null,
-      "last_modified": "Fri, 11 Dec 2026 20:26:52 GMT",
-      "newest_observation": "2026-12-08",
-      "last_validated_at": "2026-12-11T20:51:05+00:00",
-      "last_content_change_at": "2026-12-11T20:51:05+00:00",
+      "last_modified": "Wed, 16 Dec 2026 20:27:23 GMT",
+      "newest_observation": "2026-12-14",
+      "last_validated_at": "2026-12-16T21:42:47+00:00",
+      "last_content_change_at": "2026-12-16T21:42:47+00:00",
       "fresh_records": 6,
       "document_url": "https://www.cftc.gov/dea/options/financial_lof.htm"
     },
     "cpi": {
       "name": "米CPI・公表値",
       "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "validated_but_stale",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 1,
-      "last_transport_success_at": "2026-12-16T12:22:09+00:00",
+      "last_transport_success_at": "2026-12-16T21:42:47+00:00",
       "consecutive_failures": 0,
       "sha256": "c831c8a061839f609b571c688cbd267491a23b4f3b5e30a3ad16f4e9abd1353d",
       "etag": null,
       "last_modified": null,
       "newest_observation": "2026-12-10T13:30:00+00:00",
-      "last_validated_at": "2026-12-16T12:22:09+00:00",
+      "last_validated_at": "2026-12-16T21:42:47+00:00",
       "last_content_change_at": "2026-12-11T03:25:12+00:00",
       "fresh_records": 0,
       "document_url": "https://www.bls.gov/news.release/cpi.nr0.htm"
@@ -15821,22 +16196,22 @@
     "ecb": {
       "name": "ECB・公表資料",
       "url": "https://www.ecb.europa.eu/rss/press.html",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "validated_fresh",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 15,
-      "last_transport_success_at": "2026-12-16T12:22:09+00:00",
+      "last_transport_success_at": "2026-12-16T21:42:47+00:00",
       "consecutive_failures": 0,
       "sha256": "5cd0eeb3189cf9efe26c1aecd319a3e3ab6e5b20d5e0d4e9aa0f5aaea5a5dccf",
-      "etag": "\"myra-33652680\"",
+      "etag": "\"myra-339d9463\"",
       "last_modified": null,
       "newest_observation": "2026-12-14T16:40:00+00:00",
-      "last_validated_at": "2026-12-16T12:22:09+00:00",
+      "last_validated_at": "2026-12-16T21:42:47+00:00",
       "last_content_change_at": "2026-12-15T05:04:33+00:00",
       "fresh_records": 2,
       "document_url": "https://www.ecb.europa.eu/rss/press.html"
@@ -15844,16 +16219,16 @@
     "fed": {
       "name": "FRB・公表資料",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "not_modified",
       "error": null,
       "http_status": 304,
       "next_retry_at": null,
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
-      "last_transport_success_at": "2026-12-16T12:22:09+00:00",
+      "last_transport_success_at": "2026-12-16T21:42:47+00:00",
       "consecutive_failures": 0,
       "sha256": "542076575293f16977f10e32de2ee14679b312c20cf47f5faa8eb8d9405056da",
       "etag": "W/\"9ee4cab48889dd1:0\"",
@@ -15867,22 +16242,22 @@
     "ing": {
       "name": "ING・予想表",
       "url": "https://think.ing.com/forecasts/",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "validated_but_stale",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 90,
-      "last_transport_success_at": "2026-12-16T12:22:09+00:00",
+      "last_transport_success_at": "2026-12-16T21:42:47+00:00",
       "consecutive_failures": 0,
-      "sha256": "944994001141be8744460d614db38d45241e7f4568d91457757b8f0c9afa2e6e",
+      "sha256": "75c64a4a46708f95f56f0604bc6269b9709a83e769b9cc28cbbaf07b201bb23b",
       "etag": null,
-      "last_modified": "Wed, 16 Dec 2026 12:22:08 GMT",
+      "last_modified": "Wed, 16 Dec 2026 21:42:25 GMT",
       "newest_observation": null,
-      "last_validated_at": "2026-12-16T12:22:09+00:00",
+      "last_validated_at": "2026-12-16T21:42:47+00:00",
       "last_content_change_at": "2026-12-16T01:09:48+00:00",
       "fresh_records": 0,
       "document_url": "https://think.ing.com/forecasts/"
@@ -15890,16 +16265,16 @@
     "mufg": {
       "name": "MUFG・月次予想表",
       "url": "https://www.mufgresearch.com/fx/",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "format_error",
       "error": "ValueError: latest_document_link_not_found",
       "http_status": null,
-      "next_retry_at": "2026-12-16T16:22:09+00:00",
-      "attempts": 211,
+      "next_retry_at": "2026-12-17T01:42:47+00:00",
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "last_transport_success_at": "2026-12-10T09:34:16+00:00",
       "sha256": "aa7fd249306b960aad23409e8e9bb614ac972fbce9ad64df1253c4423d9858af",
       "etag": null,
@@ -15913,22 +16288,22 @@
     "ppi": {
       "name": "米PPI・公表値",
       "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "validated_fresh",
       "error": null,
       "http_status": 200,
       "next_retry_at": null,
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 1,
-      "last_transport_success_at": "2026-12-16T12:22:09+00:00",
+      "last_transport_success_at": "2026-12-16T21:42:47+00:00",
       "consecutive_failures": 0,
       "sha256": "03d509490c12dc963e92d856e2c513e60f323a49360e79edca4271a1970f026f",
       "etag": null,
       "last_modified": null,
       "newest_observation": "2026-12-15T13:30:00+00:00",
-      "last_validated_at": "2026-12-16T12:22:09+00:00",
+      "last_validated_at": "2026-12-16T21:42:47+00:00",
       "last_content_change_at": "2026-12-16T01:09:48+00:00",
       "fresh_records": 1,
       "document_url": "https://www.bls.gov/news.release/ppi.nr0.htm"
@@ -15936,16 +16311,16 @@
     "rba": {
       "name": "RBA・公表資料",
       "url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "not_modified",
       "error": null,
       "http_status": 304,
       "next_retry_at": null,
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
-      "last_transport_success_at": "2026-12-16T12:22:09+00:00",
+      "last_transport_success_at": "2026-12-16T21:42:47+00:00",
       "consecutive_failures": 0,
       "sha256": "81246f9432e0418cf9ff9ae86bfd0af5f16e7fa46bd85cf4bb2ceb8eb47899a4",
       "etag": null,
@@ -15959,12 +16334,12 @@
     "social_AUDJPY": {
       "name": "Bluesky・AUD/JPY",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=AUDJPY&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-17T12:22:09+00:00",
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0
@@ -15972,12 +16347,12 @@
     "social_AUDUSD": {
       "name": "Bluesky・AUD/USD",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=AUDUSD&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-17T12:22:09+00:00",
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
@@ -15986,12 +16361,12 @@
     "social_EURAUD": {
       "name": "Bluesky・EUR/AUD",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=EURAUD&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-17T12:22:09+00:00",
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0
@@ -15999,12 +16374,12 @@
     "social_EURGBP": {
       "name": "Bluesky・EUR/GBP",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=EURGBP&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-17T12:22:09+00:00",
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0
@@ -16012,12 +16387,12 @@
     "social_EURJPY": {
       "name": "Bluesky・EUR/JPY",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=EURJPY&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-17T12:22:09+00:00",
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0
@@ -16025,12 +16400,12 @@
     "social_EURUSD": {
       "name": "Bluesky・EUR/USD",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=EURUSD&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-17T12:22:09+00:00",
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
@@ -16039,12 +16414,12 @@
     "social_GBPAUD": {
       "name": "Bluesky・GBP/AUD",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=GBPAUD&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-17T12:22:09+00:00",
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0
@@ -16052,12 +16427,12 @@
     "social_GBPJPY": {
       "name": "Bluesky・GBP/JPY",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=GBPJPY&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-17T12:22:09+00:00",
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0
@@ -16065,12 +16440,12 @@
     "social_GBPUSD": {
       "name": "Bluesky・GBP/USD",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=GBPUSD&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "cooldown",
       "error": "同じ公開APIの認証/利用制限により停止",
       "http_status": 403,
       "next_retry_at": "2026-12-17T12:22:09+00:00",
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
@@ -16079,12 +16454,12 @@
     "social_USDJPY": {
       "name": "Bluesky・USD/JPY",
       "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=USDJPY&sort=latest&limit=25",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
-      "status": "failed",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
+      "status": "cooldown",
       "error": "HTTP 403",
       "http_status": 403,
       "next_retry_at": "2026-12-17T12:22:09+00:00",
-      "attempts": 211,
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
@@ -16093,16 +16468,16 @@
     "tankan": {
       "name": "日銀短観・企業の想定為替",
       "url": "https://www.boj.or.jp/statistics/tk/yoshi/index.htm",
-      "last_attempt_at": "2026-12-16T12:22:09+00:00",
+      "last_attempt_at": "2026-12-16T21:42:47+00:00",
       "status": "format_error",
       "error": "ValueError: tankan_publication_missing",
       "http_status": 200,
-      "next_retry_at": "2026-12-16T16:22:09+00:00",
-      "attempts": 211,
+      "next_retry_at": "2026-12-17T01:42:47+00:00",
+      "attempts": 212,
       "new_records": 0,
       "revisions": 0,
       "record_count": 0,
-      "consecutive_failures": 186,
+      "consecutive_failures": 187,
       "document_url": "https://www.boj.or.jp/statistics/tk/yoshi/tk2612.htm"
     }
   },
@@ -20641,6 +21016,33 @@
       "prior_observed_at": null,
       "observed_at": null,
       "version": 2
+    },
+    {
+      "record_id": "8d22e927ad7cc1c167b7022b",
+      "seen_at": "2026-12-16T21:42:47+00:00",
+      "prior_payload": {
+        "title": "Major Economic Indicators Latest Numbers",
+        "currencies": [
+          "USD"
+        ],
+        "updated_at": null,
+        "direction": null,
+        "role": "official_release",
+        "importance": "未分類"
+      },
+      "new_payload": {
+        "title": "Major Economic Indicators Latest Numbers",
+        "currencies": [
+          "USD"
+        ],
+        "updated_at": null,
+        "direction": null,
+        "role": "official_release",
+        "importance": "未分類"
+      },
+      "prior_observed_at": "2026-12-15T13:32:47+00:00",
+      "observed_at": "2026-12-16T15:00:25+00:00",
+      "version": 22
     }
   ],
   "runs": [
@@ -22751,6 +23153,16 @@
       "fresh_sources": 3,
       "new_records": 1,
       "revisions": 0,
+      "status": "partial",
+      "test_transport": false
+    },
+    {
+      "at": "2026-12-16T21:42:47+00:00",
+      "attempted": 22,
+      "transport_ok": 10,
+      "fresh_sources": 5,
+      "new_records": 7,
+      "revisions": 1,
       "status": "partial",
       "test_transport": false
     }
