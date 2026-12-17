@@ -1,4 +1,4 @@
-通貨心理レーダー｜2026-12-17T16:32:41+00:00
+通貨心理レーダー｜2026-12-17T21:12:01+00:00
 
 鮮度・日付・形式を通過した資料：銀行1行、直接の投資家保有6ペア、指標1件、ニュース12件。
 
@@ -12,7 +12,7 @@
 
 米PPI 総合/最終需要（2026-11・mom・SA）実績-0.1%。発表前保存の市場予想がないため、サプライズは計算しません。指標の強弱だけで為替の方向は断定しません。
 
-確認できた主な公表：FRB「Federal Reserve Board issues enforcement action with former employee of Heritage State Bank」 ／ FRB「Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank」 ／ BoE「Transcript of the Governor's pooled broadcast interview given on 17 December 2026」。
+確認できた主な公表：FRB「Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy」 ／ FRB「Federal Reserve Board issues enforcement action with former employee of Heritage State Bank」 ／ FRB「Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank」。
 
 USD/JPY｜短期：判定保留｜同方向側（保有）
 銀行 2027-03-31：下方向（1行のみ）
