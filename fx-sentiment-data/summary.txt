@@ -1,4 +1,4 @@
-通貨心理レーダー｜2026-12-21T08:51:41+00:00
+通貨心理レーダー｜2026-12-21T18:55:41+00:00
 
 鮮度・日付・形式を通過した資料：銀行1行、直接の投資家保有6ペア、指標0件、ニュース4件。
 
@@ -10,7 +10,7 @@
 
 短期の方向判断は0/10ペアで根拠を確認。未確認ペアは保留し、上昇確率・安全点数は作りません。
 
-確認できた主な公表：BLS「Major Economic Indicators Latest Numbers」 ／ ECB「Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)」 ／ BoE「PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market」。
+確認できた主な公表：BoE「Minutes of the Money Market Committee meeting – December 2026」 ／ ECB「ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers」 ／ ECB「Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework」。
 
 USD/JPY｜短期：判定保留｜同方向側（保有）
 銀行 2027-03-31：下方向（1行のみ）
